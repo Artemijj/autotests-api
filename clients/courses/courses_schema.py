@@ -1,13 +1,15 @@
-from pydantic import BaseModel, Field
+from pydantic import BaseModel, Field, ConfigDict
 
 from clients.files.files_schema import FileSchema
-from pydantic_create_user import UserSchema
+from clients.users.users_schema import UserSchema
 
 
 class CourseSchema(BaseModel):
     """
     Описание структуры курса.
     """
+    model_config = ConfigDict(populate_by_name=True)
+
     id: str
     title: str
     max_score: int = Field(alias="maxScore")
@@ -22,6 +24,8 @@ class GetCoursesQuerySchema(BaseModel):
     """
     Описание структуры запроса на получение списка курсов.
     """
+    model_config = ConfigDict(populate_by_name=True)
+
     user_id: str = Field(alias="userId")
 
 
@@ -29,6 +33,8 @@ class CreateCourseRequestSchema(BaseModel):
     """
     Описание структуры запроса на создание курса.
     """
+    model_config = ConfigDict(populate_by_name=True)
+
     title: str
     max_score: int = Field(alias="maxScore")
     min_score: int = Field(alias="minScore")
@@ -50,8 +56,10 @@ class UpdateCourseRequestSchema(BaseModel):
     """
     Описание структуры запроса на обновление курса.
     """
+    model_config = ConfigDict(populate_by_name=True)
+
     title: str | None
     max_score: int | None = Field(alias="maxScore")
-    min_score: int | None = Field(alias="maxScore")
+    min_score: int | None = Field(alias="minScore")
     description: str | None
-    estimated_time: str | None = Field(alias="maxScore")
+    estimated_time: str | None = Field(alias="estimatedTime")
