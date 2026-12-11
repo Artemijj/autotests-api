@@ -1,22 +1,25 @@
 from http import HTTPStatus
+from urllib import request
 
 import pytest
 
-from clients.users.public_users_client import get_public_users_client
-from clients.users.users_schema import CreateUserRequestSchema, CreateUserResponseSchema
+from clients.users.private_users_client import PrivateUsersClient
+from clients.users.public_users_client import PublicUsersClient
+from clients.users.users_schema import CreateUserRequestSchema, CreateUserResponseSchema, GetUserResponseSchema
+from tests.conftest import UserFixture
 # Импортируем функцию проверки статус-кода
 from tools.assertions.base import assert_status_code
 # Импортируем функцию для валидации JSON Schema
 from tools.assertions.schema import validate_json_schema
 # Импортируем функцию для проверки ответа создания юзера
-from tools.assertions.users import assert_create_user_response
+from tools.assertions.users import assert_create_user_response, assert_get_user_response
 
 
 @pytest.mark.users
 @pytest.mark.regression
-def test_create_user():
+def test_create_user(public_users_client: PublicUsersClient):
     # Инициализируем API-клиент для работы с пользователями
-    public_users_client = get_public_users_client()
+    # Перенесено в фикстуру
 
     # Формируем тело запроса на создание пользователя
     request = CreateUserRequestSchema()
@@ -35,3 +38,24 @@ def test_create_user():
 
     # Проверяем, что тело ответа соответствует ожидаемой JSON-схеме
     validate_json_schema(response.json(), response_data.model_json_schema())
+
+
+@pytest.mark.users
+@pytest.mark.regression
+def test_get_user_me(private_users_client: PrivateUsersClient, function_user: UserFixture):
+    """
+    Тест проверяет получение данных текущего авторизованного пользователя (GET /api/v1/users/me).
+    """
+    # Отправляем GET-запрос на получение данных текущего пользователя
+    response = private_users_client.get_user_me_api()
+    # Преобразуем тело ответа в Pydantic-модель
+    response_data = GetUserResponseSchema.model_validate_json(response.text)
+
+    # Проверяем статус-код ответа
+    assert_status_code(response.status_code, HTTPStatus.OK)
+    # Проверяем, что данные пользователя совпадают с данными при создании
+    assert_get_user_response(response_data, function_user.response)
+
+    # Валидируем JSON-схему ответа
+    validate_json_schema(response.json(), response_data.model_json_schema())
+
