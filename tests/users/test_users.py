@@ -1,11 +1,17 @@
 from http import HTTPStatus
 
+import allure
 import pytest
+from allure_commons.types import Severity
 
 from clients.users.private_users_client import PrivateUsersClient
 from clients.users.public_users_client import PublicUsersClient
 from clients.users.users_schema import CreateUserRequestSchema, CreateUserResponseSchema, GetUserResponseSchema
 from fixtures.users import UserFixture  # Заменяем импорт
+from tools.allure.epics import AllureEpic
+from tools.allure.features import AllureFeature
+from tools.allure.stories import AllureStory
+from tools.allure.tags import AllureTag
 # Импортируем функцию проверки статус-кода
 from tools.assertions.base import assert_status_code
 # Импортируем функцию для валидации JSON Schema
@@ -17,11 +23,21 @@ from tools.fakers import fake
 
 @pytest.mark.users
 @pytest.mark.regression
+@allure.tag(AllureTag.USERS, AllureTag.REGRESSION)
+@allure.epic(AllureEpic.LMS)  # Добавили epic
+@allure.feature(AllureFeature.USERS)  # Добавили feature # Теги для всего класса
+@allure.parent_suite(AllureEpic.LMS)  # allure.parent_suite == allure.epic
+@allure.suite(AllureFeature.USERS)  # allure.suite == allure.feature
 class TestUsers:
 
     @pytest.mark.parametrize("domain", ["mail.ru",
                                         "gmail.com",
                                         "example.com"])
+    @allure.tag(AllureTag.CREATE_ENTITY)  # Тег для конкретного теста. Используем enum
+    @allure.story(AllureStory.CREATE_ENTITY)  # Добавили story
+    @allure.sub_suite(AllureStory.CREATE_ENTITY)  # allure.sub_suite == allure.story
+    @allure.title("Create user")  # Добавляем человекочитаемый заголовок
+    @allure.severity(Severity.BLOCKER)  # Добавили severity
     def test_create_user(self, domain: str, public_users_client: PublicUsersClient):
         # Инициализируем API-клиент для работы с пользователями
         # Перенесено в фикстуру
@@ -46,6 +62,11 @@ class TestUsers:
         # Проверяем, что тело ответа соответствует ожидаемой JSON-схеме
         validate_json_schema(response.json(), response_data.model_json_schema())
 
+    @allure.tag(AllureTag.GET_ENTITY)  # Тег для конкретного теста. Используем enum
+    @allure.story(AllureStory.GET_ENTITY)  # Добавили story
+    @allure.sub_suite(AllureStory.GET_ENTITY)
+    @allure.title("Get user me")  # Добавляем человекочитаемый заголовок
+    @allure.severity(Severity.CRITICAL)  # Добавили severity
     def test_get_user_me(self, private_users_client: PrivateUsersClient, function_user: UserFixture):
         """
         Тест проверяет получение данных текущего авторизованного пользователя (GET /api/v1/users/me).
