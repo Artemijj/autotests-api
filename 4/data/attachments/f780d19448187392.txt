@@ -1,0 +1,26 @@
+INFO     HTTP_CLIENT:event_hooks.py:31 Make POST request to http://localhost:8000/api/v1/users
+INFO     HTTP_CLIENT:event_hooks.py:41 Got response 200 OK from http://localhost:8000/api/v1/users
+INFO     HTTP_CLIENT:event_hooks.py:31 Make POST request to http://localhost:8000/api/v1/authentication/login
+INFO     HTTP_CLIENT:event_hooks.py:41 Got response 200 OK from http://localhost:8000/api/v1/authentication/login
+INFO     HTTP_CLIENT:event_hooks.py:31 Make POST request to http://localhost:8000/api/v1/files
+INFO     HTTP_CLIENT:event_hooks.py:41 Got response 200 OK from http://localhost:8000/api/v1/files
+INFO     HTTP_CLIENT:event_hooks.py:31 Make POST request to http://localhost:8000/api/v1/courses
+INFO     HTTP_CLIENT:event_hooks.py:41 Got response 200 OK from http://localhost:8000/api/v1/courses
+INFO     HTTP_CLIENT:event_hooks.py:31 Make POST request to http://localhost:8000/api/v1/exercises
+INFO     HTTP_CLIENT:event_hooks.py:41 Got response 200 OK from http://localhost:8000/api/v1/exercises
+INFO     HTTP_CLIENT:event_hooks.py:31 Make GET request to http://localhost:8000/api/v1/exercises?courseId=132dcc60-8a32-4476-a3f5-f080764648a8
+INFO     HTTP_CLIENT:event_hooks.py:41 Got response 200 OK from http://localhost:8000/api/v1/exercises?courseId=132dcc60-8a32-4476-a3f5-f080764648a8
+INFO     BASE_ASSERTIONS:base.py:21 Check that response status code equals to 200
+INFO     EXERCISES_ASSERTIONS:exercises.py:122 Check get exercises response
+INFO     BASE_ASSERTIONS:base.py:76 Check that length of "exercises" equals to 1
+INFO     EXERCISES_ASSERTIONS:exercises.py:51 Check exercise
+INFO     BASE_ASSERTIONS:base.py:40 Check that "id" equals to d6671bad-1a7e-43d8-8185-851ee20bd5ad
+INFO     BASE_ASSERTIONS:base.py:40 Check that "title" equals to Several key government figure.
+INFO     BASE_ASSERTIONS:base.py:40 Check that "course_id" equals to 132dcc60-8a32-4476-a3f5-f080764648a8
+INFO     BASE_ASSERTIONS:base.py:40 Check that "max_score" equals to 91
+INFO     BASE_ASSERTIONS:base.py:40 Check that "min_score" equals to 19
+INFO     BASE_ASSERTIONS:base.py:40 Check that "order_index" equals to 91
+INFO     BASE_ASSERTIONS:base.py:40 Check that "description" equals to Skill TV article myself result walk. Care fund cultural travel increase more coach.
+Throw state go describe. Member old mother husband real stage. Among than certain sort see hear.
+INFO     BASE_ASSERTIONS:base.py:40 Check that "estimated_time" equals to 10 weeks
+INFO     SCHEMA_ASSERTIONS:schema.py:22 Validating JSON schema

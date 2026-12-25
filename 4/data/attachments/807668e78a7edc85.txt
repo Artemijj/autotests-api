@@ -1,0 +1,11 @@
+curl -X 'PATCH' \
+  'http://localhost:8000/api/v1/courses/9eabf5b6-f5a0-4127-af47-f11e097149ca' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.28.1' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTI1VDAyOjU0OjU2LjY0NjExNCIsInVzZXJfaWQiOiJkNWIzMDVhMy1jYWM4LTQzNTktYTA5NS02Mzg1ZDAyY2YwZGEifQ.wpROxWdr92Q6pX5a8L8uMeadd481TRxb98ohSZTbgGc' \
+  -H 'content-length: 270' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Development college really race example.","maxScore":51,"minScore":12,"description":"To capital less stop. Bag send me some which.\nOutside campaign seven room. Discover among central have method. Sound fish just couple modern east.","estimatedTime":"8 weeks"}'

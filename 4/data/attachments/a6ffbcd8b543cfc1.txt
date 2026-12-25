@@ -1,0 +1,16 @@
+INFO     HTTP_CLIENT:event_hooks.py:31 Make POST request to http://localhost:8000/api/v1/users
+INFO     HTTP_CLIENT:event_hooks.py:41 Got response 200 OK from http://localhost:8000/api/v1/users
+INFO     HTTP_CLIENT:event_hooks.py:31 Make POST request to http://localhost:8000/api/v1/authentication/login
+INFO     HTTP_CLIENT:event_hooks.py:41 Got response 200 OK from http://localhost:8000/api/v1/authentication/login
+INFO     HTTP_CLIENT:event_hooks.py:31 Make POST request to http://localhost:8000/api/v1/files
+INFO     HTTP_CLIENT:event_hooks.py:41 Got response 200 OK from http://localhost:8000/api/v1/files
+INFO     HTTP_CLIENT:event_hooks.py:31 Make GET request to http://localhost:8000/api/v1/files/5cdd12b6-fce5-4479-b4b4-09416b83e17d
+INFO     HTTP_CLIENT:event_hooks.py:41 Got response 200 OK from http://localhost:8000/api/v1/files/5cdd12b6-fce5-4479-b4b4-09416b83e17d
+INFO     BASE_ASSERTIONS:base.py:21 Check that response status code equals to 200
+INFO     FILES_ASSERTIONS:files.py:87 Check get file response
+INFO     FILES_ASSERTIONS:files.py:66 Check file
+INFO     BASE_ASSERTIONS:base.py:40 Check that "id" equals to 5cdd12b6-fce5-4479-b4b4-09416b83e17d
+INFO     BASE_ASSERTIONS:base.py:40 Check that "url" equals to http://localhost:8000/static/tests/0cc63d6d-671d-4851-92f5-7c4a9047e97c.png
+INFO     BASE_ASSERTIONS:base.py:40 Check that "filename" equals to 0cc63d6d-671d-4851-92f5-7c4a9047e97c.png
+INFO     BASE_ASSERTIONS:base.py:40 Check that "directory" equals to tests
+INFO     SCHEMA_ASSERTIONS:schema.py:22 Validating JSON schema

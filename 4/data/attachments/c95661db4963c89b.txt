@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.28.1' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTI1VDAyOjU0OjU3Ljc1NDg3OCIsInVzZXJfaWQiOiI2OWUzMzE3OC1mYWNhLTQ0ODMtYjkyMy1iZjJhOWFlZDY2NTEifQ.XeIe_LQoJFBkWuHI7UONWd0PPIWsJ-lt6zrTO15QuLI' \
+  -H 'content-length: 360' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Leader specific general hear.","maxScore":88,"minScore":8,"description":"Door character space avoid fund. Tend thus me across capital range.\nVote whether also page. Everyone true court. Drop federal executive.","estimatedTime":"8 weeks","previewFileId":"f60de04e-7183-4e22-8c3b-674f87b99eee","createdByUserId":"69e33178-faca-4483-b923-bf2a9aed6651"}'

@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.28.1' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTI1VDAyOjU0OjU3Ljk2NDU0NCIsInVzZXJfaWQiOiJiZjA4NGRhNi1lM2I3LTQ3ZjAtOTc4Ni03M2RmYmM0OWJjOTcifQ.aPzE1KRG3qRuoHdJ8qe8IFnoMm5qZciNjYR7OtZzon4' \
+  -H 'content-length: 397' \
+  -H 'content-type: application/json' \
+  -d '{"title":"In force ago sound middle both.","maxScore":56,"minScore":20,"description":"Tv left maybe discuss concern.\nThus toward give majority act reason. Strong you nature choice toward church. Certainly three between work production seven meeting create.","estimatedTime":"5 weeks","previewFileId":"abceaa37-bb6e-41e3-a693-a921e03e6926","createdByUserId":"bf084da6-e3b7-47f0-9786-73dfbc49bc97"}'

@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.28.1' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTI1VDAyOjU0OjU2LjY0NjExNCIsInVzZXJfaWQiOiJkNWIzMDVhMy1jYWM4LTQzNTktYTA5NS02Mzg1ZDAyY2YwZGEifQ.wpROxWdr92Q6pX5a8L8uMeadd481TRxb98ohSZTbgGc' \
+  -H 'content-length: 319' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Financial but system us wind series ever.","maxScore":60,"minScore":18,"description":"Can worry smile group magazine Congress. Billion general bad raise animal success.","estimatedTime":"10 weeks","previewFileId":"4cc4cb5a-89e4-43ae-9c42-cad5b359e2a1","createdByUserId":"d5b305a3-cac8-4359-a095-6385d02cf0da"}'

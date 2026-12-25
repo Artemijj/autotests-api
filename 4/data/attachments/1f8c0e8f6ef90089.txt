@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.28.1' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTI1VDAyOjU0OjU1Ljk0NDUxNyIsInVzZXJfaWQiOiJhZTZhNGZkNy05MGNmLTQ4MjAtODRhMi03OTNlMmZmMzE5ZTQifQ.Md1_c69fIinvNjVdh740ju47RxfU1fURRARaQUsCGHI' \
+  -H 'content-length: 337' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Any teacher discussion central not.","maxScore":72,"minScore":5,"description":"Close cold arrive level whole network upon she. Or industry hit part dark. Key herself think commercial can.","estimatedTime":"1 weeks","previewFileId":"1eb0ef1c-749f-409d-a9c8-d53e0b38a202","createdByUserId":"ae6a4fd7-90cf-4820-84a2-793e2ff319e4"}'

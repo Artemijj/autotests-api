@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.28.1' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTI1VDAyOjU0OjU4Ljg3Njc4OCIsInVzZXJfaWQiOiJkMmM0ODA5Yy1iZTU5LTQxMzYtYTQ3OC05YTg5NjU4MTExYTEifQ.52aDGpHyR3I5cq56GLIEOv-br3DJZipwNXMVAsg45YU' \
+  -H 'content-length: 377' \
+  -H 'content-type: application/json' \
+  -d '{"title":"News drug hot much approach list road.","maxScore":90,"minScore":5,"description":"Hear standard care sound nice purpose. Particularly seem always mouth official beautiful bar remember. Or generation staff region medical method.","estimatedTime":"7 weeks","previewFileId":"bb37f061-bc92-4232-85b4-33ffa0e6ab1b","createdByUserId":"d2c4809c-be59-4136-a478-9a89658111a1"}'

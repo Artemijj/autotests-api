@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.28.1' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTI1VDAyOjU0OjU5LjgwOTQzMCIsInVzZXJfaWQiOiI2NzVkOWZhOC00NzZmLTQ1NmItOWZhMi1hNDM3Y2EzNGRiODYifQ.PggczCM0-lgcyKt1zCaCgRhFk0eEQWtl8nll_1jxRrc' \
+  -H 'content-length: 399' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Easy drop get whom plant hold less return.","maxScore":55,"minScore":19,"description":"Herself wrong east require do. Cup car carry fly line itself southern.\nDifferent go fight lead I decision. Star listen ground whom recently get something decide.","estimatedTime":"2 weeks","previewFileId":"2ca12213-e7b0-4b06-a9de-32b84706acf5","createdByUserId":"675d9fa8-476f-456b-9fa2-a437ca34db86"}'

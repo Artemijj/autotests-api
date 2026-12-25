@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.28.1' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTI1VDAyOjU0OjU4LjY2Njc3OCIsInVzZXJfaWQiOiJlNzU0NzBlMy1hZjY1LTQ0N2UtOGY4Yy1jYWMwMWJmNjY3Y2YifQ.eKw8lAhLegy6bQ1d1pJzYO-jdY82QaREH0--24jX_is' \
+  -H 'content-length: 356' \
+  -H 'content-type: application/json' \
+  -d '{"title":"War south account act range.","maxScore":83,"minScore":7,"description":"Drug she floor area hit state room.\nMaintain teach impact. So first though.\nMay difference floor such. Never positive improve life.","estimatedTime":"10 weeks","previewFileId":"1a0377ba-367c-4091-b28a-5b43b1c4dcaf","createdByUserId":"e75470e3-af65-447e-8f8c-cac01bf667cf"}'
