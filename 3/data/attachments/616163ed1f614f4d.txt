@@ -1,0 +1,21 @@
+INFO     HTTP_CLIENT:event_hooks.py:31 Make POST request to http://localhost:8000/api/v1/users
+INFO     HTTP_CLIENT:event_hooks.py:41 Got response 200 OK from http://localhost:8000/api/v1/users
+INFO     HTTP_CLIENT:event_hooks.py:31 Make POST request to http://localhost:8000/api/v1/authentication/login
+INFO     HTTP_CLIENT:event_hooks.py:41 Got response 200 OK from http://localhost:8000/api/v1/authentication/login
+INFO     HTTP_CLIENT:event_hooks.py:31 Make POST request to http://localhost:8000/api/v1/files
+INFO     HTTP_CLIENT:event_hooks.py:41 Got response 200 OK from http://localhost:8000/api/v1/files
+INFO     HTTP_CLIENT:event_hooks.py:31 Make POST request to http://localhost:8000/api/v1/courses
+INFO     HTTP_CLIENT:event_hooks.py:41 Got response 200 OK from http://localhost:8000/api/v1/courses
+INFO     HTTP_CLIENT:event_hooks.py:31 Make POST request to http://localhost:8000/api/v1/exercises
+INFO     HTTP_CLIENT:event_hooks.py:41 Got response 200 OK from http://localhost:8000/api/v1/exercises
+INFO     BASE_ASSERTIONS:base.py:21 Check that response status code equals to 200
+INFO     EXERCISES_ASSERTIONS:exercises.py:30 Check create exercise response
+INFO     BASE_ASSERTIONS:base.py:40 Check that "title" equals to Particular wonder institution argue catch.
+INFO     BASE_ASSERTIONS:base.py:40 Check that "course_id" equals to 15ab3c38-7cc3-434d-8448-ac8bf2f01246
+INFO     BASE_ASSERTIONS:base.py:40 Check that "max_score" equals to 92
+INFO     BASE_ASSERTIONS:base.py:40 Check that "min_score" equals to 30
+INFO     BASE_ASSERTIONS:base.py:40 Check that "order_index" equals to 97
+INFO     BASE_ASSERTIONS:base.py:40 Check that "description" equals to Now media line lawyer. Free former take. Little hospital play stock number.
+Pick smile kitchen. Space seven land about feeling road article. Third down artist increase.
+INFO     BASE_ASSERTIONS:base.py:40 Check that "estimated_time" equals to 8 weeks
+INFO     SCHEMA_ASSERTIONS:schema.py:22 Validating JSON schema

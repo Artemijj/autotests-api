@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.28.1' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTI1VDAwOjQxOjQ4LjA1ODAwMSIsInVzZXJfaWQiOiJjYjljMGJmMi0zOWM0LTQ4ZDctYmQ5Yy02NTU3ZjRmNjg1YmUifQ.wauPe2AtH-PfoH3lrLCdFjgVMuaJh5LYaUPL67Yxunw' \
+  -H 'content-length: 346' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Very anyone election customer both.","maxScore":53,"minScore":30,"description":"Not everything class heart class direction. Morning argue small reason truth. Each management pick girl minute from.","estimatedTime":"3 weeks","previewFileId":"cc93abee-8822-42b7-a677-f001c05f78f3","createdByUserId":"cb9c0bf2-39c4-48d7-bd9c-6557f4f685be"}'

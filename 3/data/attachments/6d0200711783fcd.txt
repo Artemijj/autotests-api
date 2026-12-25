@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.28.1' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTI1VDAwOjQxOjQ0LjcwODk1OCIsInVzZXJfaWQiOiI3ZWY5YTA5MC1kZWUyLTQ1ZTctODJmOC1mOGQwMjhiNmZhMWIifQ.eXsjsP-ThZctlPIo6ZAdVGkfyxcafwPD0TVhf0AAJAI' \
+  -H 'content-length: 402' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Analysis assume feel treat news risk.","maxScore":84,"minScore":24,"description":"Voice thought set. Sometimes old hair detail party Congress compare.\nThroughout true card. List growth style condition face price. Class rest fall. Onto stand help hold.","estimatedTime":"8 weeks","previewFileId":"5a189d90-dff9-4779-952e-3ca787477f02","createdByUserId":"7ef9a090-dee2-45e7-82f8-f8d028b6fa1b"}'

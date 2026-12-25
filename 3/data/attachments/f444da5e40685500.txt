@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.28.1' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTI1VDAwOjQxOjQ3LjAyMzk5MCIsInVzZXJfaWQiOiJmMTcyOGViNy1jN2ExLTRhYWMtODNhYy1mOTAwNDY1NDdhM2MifQ.pCxfTWTfNweASwoZ45xKjL3z9TGd5sh8XsjdkBlJb6U' \
+  -H 'content-length: 404' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Cost bad growth.","maxScore":71,"minScore":12,"description":"Environment church meeting local. House story growth society sell actually.\nWay maintain identify among month field kind. Respond describe exactly with course other. End still expect TV skill.","estimatedTime":"3 weeks","previewFileId":"8c0c4db3-b988-4910-877d-cbc9c1ebb3e7","createdByUserId":"f1728eb7-c7a1-4aac-83ac-f90046547a3c"}'

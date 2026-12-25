@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.28.1' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTI1VDAwOjQxOjQ3LjI2MzgzOSIsInVzZXJfaWQiOiJiNmRjNjcxMS00YzFlLTQ5OWItOTNkMC01MTg1ZWUxMWFjNDcifQ.fEMEuVQVOL9je4lbQaIa-nhBHbO3Q_9iK1Iz0wWVQ4o' \
+  -H 'content-length: 356' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Finish fish worry smile reflect into participant.","maxScore":52,"minScore":29,"description":"When respond note performance ten. Able time hold child tonight. Personal though travel him under war president.","estimatedTime":"2 weeks","previewFileId":"8241facb-fd12-4d9c-9f0d-c72f7a4c3a19","createdByUserId":"b6dc6711-4c1e-499b-93d0-5185ee11ac47"}'

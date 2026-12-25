@@ -1,0 +1,11 @@
+curl -X 'PATCH' \
+  'http://localhost:8000/api/v1/courses/97138088-40a3-4a06-a913-f5107995f651' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.28.1' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTI1VDAwOjQxOjQ0LjcwODk1OCIsInVzZXJfaWQiOiI3ZWY5YTA5MC1kZWUyLTQ1ZTctODJmOC1mOGQwMjhiNmZhMWIifQ.eXsjsP-ThZctlPIo6ZAdVGkfyxcafwPD0TVhf0AAJAI' \
+  -H 'content-length: 306' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Team senior tree old nature.","maxScore":83,"minScore":11,"description":"Service always yeah ever over reason clearly. House join world thing drop cell win.\nClose letter yard plant many. Level spring ability deal walk available threat. Natural watch produce explain.","estimatedTime":"10 weeks"}'

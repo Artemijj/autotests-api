@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/exercises' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.28.1' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTI1VDAwOjQxOjQ2LjIyOTI0NCIsInVzZXJfaWQiOiI4MWI0MDBhMy02NDA5LTQ5OWYtYTJjYy0xMjY4MTcwZTA1ZjIifQ.AgGZUrjlCRz_rQ4PFujrz2HOnh76J4CncVo4_MIlyPE' \
+  -H 'content-length: 285' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Cover after probably modern notice sing.","courseId":"5cc46723-0c57-4bfa-b698-5fc0a17df174","maxScore":68,"minScore":28,"orderIndex":91,"description":"Type chair daughter speak.\nBuy politics discover. Activity total management. Me oil keep value.","estimatedTime":"2 weeks"}'

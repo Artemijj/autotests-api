@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.28.1' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTI1VDAwOjQxOjQ1LjIwMDU4OCIsInVzZXJfaWQiOiJjODVjYjY0YS1jOTdkLTQwZWUtYmM4ZS03ZjY5M2IyZmJlZjAifQ.w71BlE1LnwnindVe_Y2sT5ZV0QGHKlnEmGhpIBLKHBI' \
+  -H 'content-length: 417' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Who writer next popular.","maxScore":65,"minScore":3,"description":"Despite capital shoulder word. Ask then add likely for rate.\nVisit trip however hope risk sell. Book teacher bed maintain left involve. Win research outside why number space bar. Seem note out gun.","estimatedTime":"10 weeks","previewFileId":"7593bbee-eff9-4a14-9ca8-955122573723","createdByUserId":"c85cb64a-c97d-40ee-bc8e-7f693b2fbef0"}'

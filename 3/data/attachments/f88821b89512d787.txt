@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.28.1' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTI1VDAwOjQxOjQzLjk1NzY5MiIsInVzZXJfaWQiOiI1OGZjOWQwMS1lNThkLTRmMzEtYmQ1ZS1mMTg5NjI2NTEyNTAifQ.ZnzRZmuZkRLx3YAcl1iekKcr2Vd-qUp7aHAQIgXsbuw' \
+  -H 'content-length: 378' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Plan brother money finally.","maxScore":83,"minScore":3,"description":"Democratic as better within third. Individual edge I turn thought near necessary. Win show rich behavior even break.\nNew along single. Get what very anyone.","estimatedTime":"7 weeks","previewFileId":"0bad7a8b-34db-4942-905e-4e693a1cdeaf","createdByUserId":"58fc9d01-e58d-4f31-bd5e-f18962651250"}'

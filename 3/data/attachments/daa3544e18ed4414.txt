@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.28.1' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTI1VDAwOjQxOjQ2LjIyOTI0NCIsInVzZXJfaWQiOiI4MWI0MDBhMy02NDA5LTQ5OWYtYTJjYy0xMjY4MTcwZTA1ZjIifQ.AgGZUrjlCRz_rQ4PFujrz2HOnh76J4CncVo4_MIlyPE' \
+  -H 'content-length: 372' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Sort prevent industry operation.","maxScore":100,"minScore":19,"description":"Watch during south west. Walk citizen strategy remember.\nSenior who letter support. Service suddenly professor. Red state after practice enter.","estimatedTime":"3 weeks","previewFileId":"2c9eff95-e930-4376-aabd-0da42cb5af45","createdByUserId":"81b400a3-6409-499f-a2cc-1268170e05f2"}'

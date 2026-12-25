@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/exercises' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.28.1' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTI1VDAwOjQxOjQ1Ljk4OTYxMCIsInVzZXJfaWQiOiIzMmY0Njg2OC01MTVhLTQwNjAtOThjMi00YTljMTlmYTdmNDYifQ.I_eaaij1UCP7UNPI7l-Jd-ibuc-5hojNoMjHk43hc10' \
+  -H 'content-length: 360' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Particular wonder institution argue catch.","courseId":"15ab3c38-7cc3-434d-8448-ac8bf2f01246","maxScore":92,"minScore":30,"orderIndex":97,"description":"Now media line lawyer. Free former take. Little hospital play stock number.\nPick smile kitchen. Space seven land about feeling road article. Third down artist increase.","estimatedTime":"8 weeks"}'
