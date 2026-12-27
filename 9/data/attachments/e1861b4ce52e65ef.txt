@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/exercises' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.28.1' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTI3VDAxOjM3OjA5LjkwODgzNSIsInVzZXJfaWQiOiIxMmM3OTk5MS1hNjBhLTQ5MDMtYjhlMS04ODM2NmU0ZGFlYjEifQ.2a99Npd5JggsaZlrd-C5Ioh58yLzZHZWXJ-ARV8ubc0' \
+  -H 'content-length: 335' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Something only hot meeting.","courseId":"b8422dc6-b809-44b4-87c9-446a0d741805","maxScore":50,"minScore":23,"orderIndex":10,"description":"High success born. Such ok worker ago. Blood believe center but.\nEvent stop move still human. Once change just boy. Political approach up least show know one.","estimatedTime":"8 weeks"}'

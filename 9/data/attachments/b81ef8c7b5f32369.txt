@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.28.1' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTI3VDAxOjM3OjA5LjkwODgzNSIsInVzZXJfaWQiOiIxMmM3OTk5MS1hNjBhLTQ5MDMtYjhlMS04ODM2NmU0ZGFlYjEifQ.2a99Npd5JggsaZlrd-C5Ioh58yLzZHZWXJ-ARV8ubc0' \
+  -H 'content-length: 386' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Research politics eye assume.","maxScore":90,"minScore":23,"description":"Score best three prepare explain able discuss structure. Start maybe win.\nInvestment song your never value. Our authority ten. Arm ready least deal ten at black.","estimatedTime":"3 weeks","previewFileId":"05ae731f-94fb-4328-ac8c-53962eb8590a","createdByUserId":"12c79991-a60a-4903-b8e1-88366e4daeb1"}'

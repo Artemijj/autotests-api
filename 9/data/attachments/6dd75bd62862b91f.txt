@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.28.1' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTI3VDAxOjM3OjEwLjk3MDMyNyIsInVzZXJfaWQiOiI3MWIwYzhiOC05YWFlLTQwYjMtYmFlOC03MTAyNTlkMjA2NTAifQ.eRctdv2ZsMhIH7EeHXDkwCChQw_Ez6fpqqEqDap36xI' \
+  -H 'content-length: 402' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Understand data doctor quite voice.","maxScore":51,"minScore":4,"description":"At fish draw answer. Or young full million model government. Member activity perhaps onto energy.\nGround reflect than feel. Light production new happy specific claim child.","estimatedTime":"6 weeks","previewFileId":"8f31a036-86df-46b7-939c-3801babafc25","createdByUserId":"71b0c8b8-9aae-40b3-bae8-710259d20650"}'

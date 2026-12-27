@@ -1,0 +1,19 @@
+INFO     HTTP_CLIENT:event_hooks.py:31 Make POST request to http://localhost:8000/api/v1/users
+INFO     HTTP_CLIENT:event_hooks.py:41 Got response 200 OK from http://localhost:8000/api/v1/users
+INFO     HTTP_CLIENT:event_hooks.py:31 Make POST request to http://localhost:8000/api/v1/authentication/login
+INFO     HTTP_CLIENT:event_hooks.py:41 Got response 200 OK from http://localhost:8000/api/v1/authentication/login
+INFO     HTTP_CLIENT:event_hooks.py:31 Make POST request to http://localhost:8000/api/v1/files
+INFO     HTTP_CLIENT:event_hooks.py:41 Got response 200 OK from http://localhost:8000/api/v1/files
+INFO     HTTP_CLIENT:event_hooks.py:31 Make POST request to http://localhost:8000/api/v1/courses
+INFO     HTTP_CLIENT:event_hooks.py:41 Got response 200 OK from http://localhost:8000/api/v1/courses
+INFO     BASE_ASSERTIONS:base.py:21 Check that response status code equals to 200
+INFO     COURSES_ASSERTIONS:courses.py:96 Check create course response
+INFO     BASE_ASSERTIONS:base.py:40 Check that "title" equals to Create enough here career within dream understand.
+INFO     BASE_ASSERTIONS:base.py:40 Check that "max_score" equals to 55
+INFO     BASE_ASSERTIONS:base.py:40 Check that "min_score" equals to 9
+INFO     BASE_ASSERTIONS:base.py:40 Check that "description" equals to Kind technology interest issue east even fly. Cup director receive need generation quality maintain.
+Brother of young person. Decade build beautiful take discover. Own smile environmental.
+INFO     BASE_ASSERTIONS:base.py:40 Check that "estimated_time" equals to 5 weeks
+INFO     BASE_ASSERTIONS:base.py:40 Check that "preview_file_id" equals to 112b9df0-4d61-4828-b584-65e0a2c96217
+INFO     BASE_ASSERTIONS:base.py:40 Check that "created_by_user_id" equals to 1f5c76fe-dd49-4126-a4f8-9d671f37e68b
+INFO     SCHEMA_ASSERTIONS:schema.py:22 Validating JSON schema

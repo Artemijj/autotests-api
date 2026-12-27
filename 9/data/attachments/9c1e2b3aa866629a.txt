@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.28.1' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTI3VDAxOjM3OjA5LjY3MDA5NCIsInVzZXJfaWQiOiIxZjVjNzZmZS1kZDQ5LTQxMjYtYTRmOC05ZDY3MWYzN2U2OGIifQ.sAmiOCSDqTgmONgg1BgI86FP6ttHw8oUf3IbkMk2VAM' \
+  -H 'content-length: 433' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Create enough here career within dream understand.","maxScore":55,"minScore":9,"description":"Kind technology interest issue east even fly. Cup director receive need generation quality maintain.\nBrother of young person. Decade build beautiful take discover. Own smile environmental.","estimatedTime":"5 weeks","previewFileId":"112b9df0-4d61-4828-b584-65e0a2c96217","createdByUserId":"1f5c76fe-dd49-4126-a4f8-9d671f37e68b"}'

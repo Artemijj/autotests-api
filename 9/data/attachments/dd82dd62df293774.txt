@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.28.1' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTI3VDAxOjM3OjA4Ljg2MjIxMiIsInVzZXJfaWQiOiJhOTI5ODhhMy05OGQ4LTQxNmYtOGU3Ny0xODcyMGZlZmY3NTgifQ.25QjAakoHY2uRkSU9Nqod-44AluxFi27JMJUSL09VT8' \
+  -H 'content-length: 399' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Certain condition check rate none improve center.","maxScore":78,"minScore":13,"description":"Case lead pull by education. Human important list staff old white door continue. Stop almost tonight structure these.\nAction campaign general fast choose.","estimatedTime":"9 weeks","previewFileId":"41f419a7-f411-4ad0-b825-86ba4632c105","createdByUserId":"a92988a3-98d8-416f-8e77-18720feff758"}'

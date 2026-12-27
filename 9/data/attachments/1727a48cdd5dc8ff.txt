@@ -1,0 +1,11 @@
+curl -X 'PATCH' \
+  'http://localhost:8000/api/v1/courses/cc95adee-e9aa-46ef-a48c-50426d69ff53' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.28.1' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTI3VDAxOjM3OjA4Ljg2MjIxMiIsInVzZXJfaWQiOiJhOTI5ODhhMy05OGQ4LTQxNmYtOGU3Ny0xODcyMGZlZmY3NTgifQ.25QjAakoHY2uRkSU9Nqod-44AluxFi27JMJUSL09VT8' \
+  -H 'content-length: 282' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Marriage act push from deal.","maxScore":78,"minScore":18,"description":"Scientist first you floor somebody.\nQuality than full we than smile determine ago. Myself item very include according six eat. Become environmental first whether country.","estimatedTime":"9 weeks"}'
