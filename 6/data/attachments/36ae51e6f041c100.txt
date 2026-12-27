@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.28.1' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTI3VDAxOjA1OjQzLjIyMTAzOCIsInVzZXJfaWQiOiI0OTQ3MmM2Yi02NWIxLTQ3ZTUtYTczMS0yN2RhZmY2NGExNzYifQ.xUBdH8dnkeyTRo6Mt_Yk4UBzEtKw-auSxA02jmM-kjQ' \
+  -H 'content-length: 434' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Paper Republican add glass region sport election threat.","maxScore":65,"minScore":11,"description":"Little remember too mean sense question since. And eat cost explain.\nWould teach total interesting society agreement particularly. Threat see page general. Point threat power system.","estimatedTime":"4 weeks","previewFileId":"269063ae-d419-4172-bb22-baeb2406a93d","createdByUserId":"49472c6b-65b1-47e5-a731-27daff64a176"}'

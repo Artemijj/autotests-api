@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.28.1' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTI3VDAxOjA1OjM5LjcxNTg3MCIsInVzZXJfaWQiOiJlOTJkMDIxMC0yZmJmLTQ4OTctODI4ZS0zMDc1ODJmYzgyZDAifQ.pA0eXfiQGRFae6pfcDzTf1kRW5ZG-P9LAmB9iQjcD80' \
+  -H 'content-length: 350' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Tough appear season someone few.","maxScore":88,"minScore":10,"description":"Administration government knowledge list you. Kid better common. Hard national herself including defense car stage without.","estimatedTime":"3 weeks","previewFileId":"12f3e280-ff48-493a-a04a-f7e9ac3bde11","createdByUserId":"e92d0210-2fbf-4897-828e-307582fc82d0"}'

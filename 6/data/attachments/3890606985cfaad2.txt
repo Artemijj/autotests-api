@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/exercises' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.28.1' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTI3VDAxOjA1OjQxLjc5NTkyOCIsInVzZXJfaWQiOiI2NjEzMzQ0Ny04ODMzLTQzZWMtYmEzNi1mZjE5NmJlOTcxZjUifQ.pzI-GY-MN_HZCtcH95aq6zVVRKrjq9ruNtAYmPQBFAI' \
+  -H 'content-length: 359' \
+  -H 'content-type: application/json' \
+  -d '{"title":"War all through could start partner open kid.","courseId":"e67ebc87-1a86-40a9-b830-1241ea156081","maxScore":87,"minScore":4,"orderIndex":33,"description":"Consider large foot future later country read true. Face that seem matter to.\nCup need leave ten whose pass. True threat by minute. Very knowledge second generation.","estimatedTime":"4 weeks"}'

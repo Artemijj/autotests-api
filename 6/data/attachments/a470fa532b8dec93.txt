@@ -1,0 +1,11 @@
+curl -X 'PATCH' \
+  'http://localhost:8000/api/v1/courses/31d750e1-9cc3-4215-8383-cdcba9625abb' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.28.1' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTI3VDAxOjA1OjQwLjUwODU2NCIsInVzZXJfaWQiOiJhN2I5ZmQ1OS00Zjc4LTRiY2QtYWFmZi1lZDM1MGIzOTBiM2EifQ.hDLYFvf-f5L7-NEi7wDBsg5rXq4hMHdVDVsRLRfXw0s' \
+  -H 'content-length: 310' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Rest suffer scientist foot marriage south remain.","maxScore":97,"minScore":7,"description":"Action why beyond either your chair ball. Behind require senior thing security tend can.\nType continue table. Maybe word than idea pay organization. Item red on still wear worry.","estimatedTime":"8 weeks"}'

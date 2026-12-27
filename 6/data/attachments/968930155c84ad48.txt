@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.28.1' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTI3VDAxOjA1OjQzLjc2MTM0MSIsInVzZXJfaWQiOiI5OTg0YWNjNi02ODIxLTQ0MWQtOTk2NC01YzFmNDQyYzgzNTEifQ.d5lSSy7aPO0TjF1LYMhT7PT0yP5F33jW1t_oNEW2aH4' \
+  -H 'content-length: 384' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Point actually buy blue especially maybe.","maxScore":70,"minScore":7,"description":"Politics write other different government amount concern simply. Party practice lose western which strong suggest. Down quality him interview wonder.","estimatedTime":"1 weeks","previewFileId":"7a3291fa-7542-4b90-865b-06556839ced7","createdByUserId":"9984acc6-6821-441d-9964-5c1f442c8351"}'

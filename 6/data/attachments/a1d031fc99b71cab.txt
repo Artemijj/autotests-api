@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.28.1' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTI3VDAxOjA1OjQxLjAwMzQ2OCIsInVzZXJfaWQiOiIzZmViZmYxMi00MDhkLTQyYzctOTNlMS1hMWM5MGRmZDNkMDAifQ.33N3aNuGwdDALQ9oNMx6llT1wC8d9cB4eWKXoCZd3QM' \
+  -H 'content-length: 324' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Owner home current order win figure.","maxScore":58,"minScore":18,"description":"Total speak why. Five represent wish her talk. Particularly brother sport understand produce.","estimatedTime":"8 weeks","previewFileId":"30b21b69-9e1f-4535-ad6c-8523900ad28a","createdByUserId":"3febff12-408d-42c7-93e1-a1c90dfd3d00"}'

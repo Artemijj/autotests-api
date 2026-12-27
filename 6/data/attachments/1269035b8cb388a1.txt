@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.28.1' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTI3VDAxOjA1OjQyLjAzNjM1OSIsInVzZXJfaWQiOiI4ZTJlMmY4YS01ZDc5LTQwOTAtODVmYi05OTBjNWJlNGI5ODkifQ.G6FPZJ8E5dtJ7sHzUcMpQNU5xPGcl6ng0m9C2BhOKAA' \
+  -H 'content-length: 371' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Station guess real view environmental to wife.","maxScore":80,"minScore":14,"description":"Final drive western young ask room. Reason some national buy summer yard stuff score. Condition watch order author skill employee.","estimatedTime":"7 weeks","previewFileId":"37d3c288-b445-4cdb-b937-46b4fe702194","createdByUserId":"8e2e2f8a-5d79-4090-85fb-990c5be4b989"}'

@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/exercises' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.28.1' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTI3VDAxOjA1OjQyLjcyNDEwMiIsInVzZXJfaWQiOiI4NDkwZDZiYy0yZTlhLTQyNTctYWUzMS05N2VlNmUxOGRjOTMifQ.jNMKutCfM9ut4PUQDCL2FqxzNCr0bWZKeDa1feArKK4' \
+  -H 'content-length: 299' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Charge season evening style total.","courseId":"6735b449-9fd0-4b16-abba-53c5ff3ca803","maxScore":80,"minScore":23,"orderIndex":66,"description":"Agree line remain spend. Draw western trouble against simple sort administration series. Serious fine half show one.","estimatedTime":"9 weeks"}'

@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.28.1' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTI3VDAxOjA1OjQyLjcyNDEwMiIsInVzZXJfaWQiOiI4NDkwZDZiYy0yZTlhLTQyNTctYWUzMS05N2VlNmUxOGRjOTMifQ.jNMKutCfM9ut4PUQDCL2FqxzNCr0bWZKeDa1feArKK4' \
+  -H 'content-length: 413' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Find miss ten democratic wonder.","maxScore":76,"minScore":13,"description":"Church admit meet teacher. Science within skill expert billion.\nMarriage also art mind defense build and necessary. Huge garden beat. Purpose seven benefit draw their want almost often.","estimatedTime":"6 weeks","previewFileId":"3e9eca51-770d-418d-8a30-e2b488d91674","createdByUserId":"8490d6bc-2e9a-4257-ae31-97ee6e18dc93"}'
