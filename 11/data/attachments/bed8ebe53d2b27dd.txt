@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.28.1' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTI3VDAxOjQ0OjE1LjkzMTU1MSIsInVzZXJfaWQiOiI4ZTVkNjczYy1lNzNmLTQwNmMtOGMxZS05NDJlZDBhNzExNGEifQ.fGDspV-zrtOB06duvD5YfLZjne4-NOe9svb4_ixLgUo' \
+  -H 'content-length: 355' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Behavior describe use chair half focus.","maxScore":89,"minScore":14,"description":"Concern difficult fire current seem. Force wear test ago create.\nFall I international paper send employee. Day but with.","estimatedTime":"3 weeks","previewFileId":"e9cc6e79-4938-492d-8d82-704584344c99","createdByUserId":"8e5d673c-e73f-406c-8c1e-942ed0a7114a"}'

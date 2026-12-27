@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.28.1' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTI3VDAxOjQ0OjE5Ljc0Njk3NyIsInVzZXJfaWQiOiIzNjVkN2Q1Yi0wZWZmLTQ5MDYtYjYxZS02ZjMyOTZkMjBkOGYifQ.U8S0QUZXq3lXx3P6YFYrld9uisCtb5k3h9JjN0G6G1I' \
+  -H 'content-length: 363' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Entire law later.","maxScore":83,"minScore":6,"description":"House quite of collection account black. Glass strong child imagine particularly table staff but. Report air next how major set. Voice most by standard.","estimatedTime":"2 weeks","previewFileId":"efdda991-0486-4de9-8d38-36fcc7b94a47","createdByUserId":"365d7d5b-0eff-4906-b61e-6f3296d20d8f"}'

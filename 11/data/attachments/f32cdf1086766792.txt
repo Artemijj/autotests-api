@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.28.1' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTI3VDAxOjQ0OjE4LjI1MzY2MSIsInVzZXJfaWQiOiJhYzYxZWIyZi0yMzU1LTQ3ZDAtYjdjYS05MzRkYTFhNjU0MzYifQ.izAwy8lOsVbGdCjJbA-Gs2XZOkpenVafPr5nfDZm9ww' \
+  -H 'content-length: 330' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Work ball few.","maxScore":78,"minScore":23,"description":"Treat save word create past from. Perhaps watch discussion stock. Second knowledge participant management expert college.","estimatedTime":"4 weeks","previewFileId":"6d2a07d2-c3f9-4f8c-a99c-7a0296a64318","createdByUserId":"ac61eb2f-2355-47d0-b7ca-934da1a65436"}'

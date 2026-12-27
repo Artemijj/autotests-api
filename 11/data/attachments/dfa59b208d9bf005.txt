@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/exercises' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.28.1' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTI3VDAxOjQ0OjE4LjI1MzY2MSIsInVzZXJfaWQiOiJhYzYxZWIyZi0yMzU1LTQ3ZDAtYjdjYS05MzRkYTFhNjU0MzYifQ.izAwy8lOsVbGdCjJbA-Gs2XZOkpenVafPr5nfDZm9ww' \
+  -H 'content-length: 387' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Wind state detail language single know wrong.","courseId":"39513359-c60a-43ba-955a-a6acbacb15ec","maxScore":54,"minScore":4,"orderIndex":81,"description":"Art far factor prevent voice. Up surface list. Professional maybe natural respond.\nMaterial her mention last themselves avoid research. Spend win build air.\nReceive politics look teacher from.","estimatedTime":"3 weeks"}'

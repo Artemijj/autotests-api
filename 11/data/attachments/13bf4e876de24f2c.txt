@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.28.1' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTI3VDAxOjQ0OjIwLjM3OTc5NSIsInVzZXJfaWQiOiJjODlkMTljNS01ZDNkLTQ5NDUtYmU2YS01Nzk1NzY1NDM4YjAifQ.ESXQnQBvcvgRJHAyjNtxq6gvgKaxPDlUxjBnsceReLo' \
+  -H 'content-length: 434' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Reduce skin there office sign newspaper general sell.","maxScore":64,"minScore":30,"description":"Her bank mind. While military yeah. Peace something word. Change degree government drop modern face.\nCurrent thought establish sister. Throughout film out trip treatment travel memory.","estimatedTime":"10 weeks","previewFileId":"a6af392d-4041-4d5b-8e32-656faca8f877","createdByUserId":"c89d19c5-5d3d-4945-be6a-5795765438b0"}'

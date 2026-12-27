@@ -1,0 +1,22 @@
+INFO     HTTP_CLIENT:event_hooks.py:31 Make POST request to http://localhost:8000/api/v1/users
+INFO     HTTP_CLIENT:event_hooks.py:41 Got response 200 OK from http://localhost:8000/api/v1/users
+INFO     HTTP_CLIENT:event_hooks.py:31 Make POST request to http://localhost:8000/api/v1/authentication/login
+INFO     HTTP_CLIENT:event_hooks.py:41 Got response 200 OK from http://localhost:8000/api/v1/authentication/login
+INFO     HTTP_CLIENT:event_hooks.py:31 Make POST request to http://localhost:8000/api/v1/files
+INFO     HTTP_CLIENT:event_hooks.py:41 Got response 200 OK from http://localhost:8000/api/v1/files
+INFO     HTTP_CLIENT:event_hooks.py:31 Make POST request to http://localhost:8000/api/v1/courses
+INFO     HTTP_CLIENT:event_hooks.py:41 Got response 200 OK from http://localhost:8000/api/v1/courses
+INFO     HTTP_CLIENT:event_hooks.py:31 Make POST request to http://localhost:8000/api/v1/exercises
+INFO     HTTP_CLIENT:event_hooks.py:41 Got response 200 OK from http://localhost:8000/api/v1/exercises
+INFO     BASE_ASSERTIONS:base.py:21 Check that response status code equals to 200
+INFO     EXERCISES_ASSERTIONS:exercises.py:30 Check create exercise response
+INFO     BASE_ASSERTIONS:base.py:40 Check that "title" equals to Wind state detail language single know wrong.
+INFO     BASE_ASSERTIONS:base.py:40 Check that "course_id" equals to 39513359-c60a-43ba-955a-a6acbacb15ec
+INFO     BASE_ASSERTIONS:base.py:40 Check that "max_score" equals to 54
+INFO     BASE_ASSERTIONS:base.py:40 Check that "min_score" equals to 4
+INFO     BASE_ASSERTIONS:base.py:40 Check that "order_index" equals to 81
+INFO     BASE_ASSERTIONS:base.py:40 Check that "description" equals to Art far factor prevent voice. Up surface list. Professional maybe natural respond.
+Material her mention last themselves avoid research. Spend win build air.
+Receive politics look teacher from.
+INFO     BASE_ASSERTIONS:base.py:40 Check that "estimated_time" equals to 3 weeks
+INFO     SCHEMA_ASSERTIONS:schema.py:22 Validating JSON schema

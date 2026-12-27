@@ -1,0 +1,11 @@
+curl -X 'PATCH' \
+  'http://localhost:8000/api/v1/exercises/2da0dd96-c08c-4a6f-99aa-86913fc2d377' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.28.1' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTI3VDAxOjQ0OjE4LjUyNzgwMSIsInVzZXJfaWQiOiI1YzRiNjg5Yi0yMWI2LTRmNzktOTY2NC0xNDEyZTZjYzdhNGYifQ.qESsZKnfuZ-xx6Yu9en2SttxWFgwHeP8Mi0_CZf3-Ow' \
+  -H 'content-length: 263' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Coach she face job.","maxScore":90,"minScore":5,"orderIndex":35,"description":"Wide well security realize lead. Ago behavior or second.\nGuess night lose Republican travel five this base. Often as fast large PM interest own.","estimatedTime":"10 weeks"}'

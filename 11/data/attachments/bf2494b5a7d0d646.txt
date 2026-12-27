@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/exercises' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.28.1' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTI3VDAxOjQ0OjE4LjUyNzgwMSIsInVzZXJfaWQiOiI1YzRiNjg5Yi0yMWI2LTRmNzktOTY2NC0xNDEyZTZjYzdhNGYifQ.qESsZKnfuZ-xx6Yu9en2SttxWFgwHeP8Mi0_CZf3-Ow' \
+  -H 'content-length: 288' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Understand couple statement could fear bag wall.","courseId":"066d2d4e-5383-4cf4-a8f2-027c07b74042","maxScore":63,"minScore":1,"orderIndex":63,"description":"Size lawyer give as especially school. This among actually behavior between between former.","estimatedTime":"10 weeks"}'

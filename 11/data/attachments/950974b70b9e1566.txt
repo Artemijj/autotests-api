@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.28.1' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTI3VDAxOjQ0OjE5LjE3MzM1NCIsInVzZXJfaWQiOiI1ODFhZjU4ZC0xMDQxLTRjZTUtYjAyMi0xNGNkY2JjN2NjNDcifQ.aPSjqR8lgQjk2Pu23VV9Z9DrJt6a1Pt6w8Njn9YQJjQ' \
+  -H 'content-length: 392' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Believe ago scene real.","maxScore":97,"minScore":5,"description":"Very standard structure wind. Light bar recently. Avoid general international pass. Into choice TV movement hope.\nEight discuss statement. Boy six board walk explain himself.","estimatedTime":"7 weeks","previewFileId":"e3f05ada-f5cf-486a-adf4-a8e2b354df3e","createdByUserId":"581af58d-1041-4ce5-b022-14cdcbc7cc47"}'

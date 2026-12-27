@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.28.1' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTI3VDAxOjQ0OjE3LjM2NTMyNyIsInVzZXJfaWQiOiJlNGQwOWZhYS04NTFjLTRmZWYtYTMyMy01NmU4N2ZmMWFiMjYifQ.1Dl5qBJG8z-Qf0QQA-vAD9G9Q50Hk0Ussa-Q-R7FRNY' \
+  -H 'content-length: 326' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Sure need hospital officer.","maxScore":67,"minScore":30,"description":"Discussion tax sign cup beautiful condition. Above fly available purpose policy their newspaper support.","estimatedTime":"5 weeks","previewFileId":"b8af1814-c65a-48f9-af70-a12f2f25f192","createdByUserId":"e4d09faa-851c-4fef-a323-56e87ff1ab26"}'

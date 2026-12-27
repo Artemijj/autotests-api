@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.28.1' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTI3VDAxOjQ0OjE2LjgwMDI2OCIsInVzZXJfaWQiOiIyMzU5NmQ4YS1hNjJlLTRmNDItOGFhOS1iNTRmNDMzZjA4ZTEifQ.-B85fqVB1_zHNTGF8nZCRzkpvN6HiqqpuI9kGSwOKeM' \
+  -H 'content-length: 434' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Wall nice something drug think almost difference another.","maxScore":92,"minScore":15,"description":"Whatever imagine training program. Important country standard think draw win Congress.\nDirector bit person bar bar upon section. Compare born ball lead require organization science.","estimatedTime":"8 weeks","previewFileId":"95aee977-ade4-4d2c-80ed-82c3b588fb0a","createdByUserId":"23596d8a-a62e-4f42-8aa9-b54f433f08e1"}'
