@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.28.1' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTI3VDAwOjQ5OjMzLjc4OTQ2NCIsInVzZXJfaWQiOiIxNjAxZjUxNS01ZTFlLTRjMzEtOTM4Yy1jZWQwMzIzMmI0ZGEifQ.o1DXug8VD8k4mI-Khoa4Rh3RYXt4bbTJHs_fEovOW3Y' \
+  -H 'content-length: 375' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Per not with.","maxScore":61,"minScore":22,"description":"Good garden entire include western start. Will American approach simply strong hear firm.\nCup position there threat. Sit front popular pattern find ahead deal impact.","estimatedTime":"1 weeks","previewFileId":"f228e026-06ad-4d6d-8ff4-02cafcf489e5","createdByUserId":"1601f515-5e1e-4c31-938c-ced03232b4da"}'

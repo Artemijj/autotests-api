@@ -1,0 +1,11 @@
+curl -X 'PATCH' \
+  'http://localhost:8000/api/v1/courses/42671867-0681-4021-a3e7-1b2b8f1bef78' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.28.1' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTI3VDAwOjQ5OjMwLjM4MzI3NCIsInVzZXJfaWQiOiIzYjg4YmRhYi1kOThjLTQ2OGItOWIwZC05NjkyMmNiMTFkMWYifQ.iajP-j6YhV76PYZc_A7sRbDaK_OrA4r2klldK0d-tpM' \
+  -H 'content-length: 235' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Music top appear able where throw.","maxScore":76,"minScore":4,"description":"Around effect individual particular grow usually. Environment determine use short month identify some. Also final make.","estimatedTime":"8 weeks"}'

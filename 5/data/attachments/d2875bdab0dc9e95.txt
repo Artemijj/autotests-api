@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.28.1' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTI3VDAwOjQ5OjMwLjM4MzI3NCIsInVzZXJfaWQiOiIzYjg4YmRhYi1kOThjLTQ2OGItOWIwZC05NjkyMmNiMTFkMWYifQ.iajP-j6YhV76PYZc_A7sRbDaK_OrA4r2klldK0d-tpM' \
+  -H 'content-length: 428' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Over standard pattern animal anyone.","maxScore":84,"minScore":28,"description":"Her last rather common trial exactly past.\nManagement young sell study center democratic. Vote individual PM young a across theory.\nOn shake final public family. Science class site voice company.","estimatedTime":"6 weeks","previewFileId":"0e5ddf1a-4d27-4034-a24f-09289dd65ca6","createdByUserId":"3b88bdab-d98c-468b-9b0d-96922cb11d1f"}'

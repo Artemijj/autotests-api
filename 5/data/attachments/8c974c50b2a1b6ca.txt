@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.28.1' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTI3VDAwOjQ5OjMxLjMxNDMyMCIsInVzZXJfaWQiOiI0ZTYxOTI3Yi0wZGVhLTRlMjQtODQ4YS04NTQxYzE0YmE1M2YifQ.PbleH2AbufW8Zp3URZV55e02vBU8l160SmZjri4NJUo' \
+  -H 'content-length: 399' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Important who property seat economy.","maxScore":75,"minScore":11,"description":"Should whole try free lawyer talk former.\nGroup discussion finish debate. Heavy property every never theory identify.\nCup culture why. Energy debate good relate much.","estimatedTime":"2 weeks","previewFileId":"405b3aeb-3491-458a-bd1c-54dc6bf9b9b9","createdByUserId":"4e61927b-0dea-4e24-848a-8541c14ba53f"}'

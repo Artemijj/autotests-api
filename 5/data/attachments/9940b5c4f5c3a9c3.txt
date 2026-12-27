@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.28.1' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTI3VDAwOjQ5OjI5Ljc5MDAyNiIsInVzZXJfaWQiOiI4YTVjNWRmMS01YzUwLTQ0ZjctOWY3MS1iYTExNzg0MjM3ZmEifQ.zdDUzla1hmF3cvRyzIpahGPD3cixl0SUlVlmW_2WFY4' \
+  -H 'content-length: 328' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Within control consumer.","maxScore":89,"minScore":15,"description":"Consider himself ask because describe.\nFour huge successful leave officer. Serve generation often nice edge.","estimatedTime":"6 weeks","previewFileId":"2b97a5a5-25e5-4e1f-9673-1ae65c91c3fb","createdByUserId":"8a5c5df1-5c50-44f7-9f71-ba11784237fa"}'

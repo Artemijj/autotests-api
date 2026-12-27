@@ -1,0 +1,33 @@
+INFO     HTTP_CLIENT:event_hooks.py:31 Make POST request to http://localhost:8000/api/v1/users
+INFO     HTTP_CLIENT:event_hooks.py:41 Got response 200 OK from http://localhost:8000/api/v1/users
+INFO     HTTP_CLIENT:event_hooks.py:31 Make POST request to http://localhost:8000/api/v1/authentication/login
+INFO     HTTP_CLIENT:event_hooks.py:41 Got response 200 OK from http://localhost:8000/api/v1/authentication/login
+INFO     HTTP_CLIENT:event_hooks.py:31 Make POST request to http://localhost:8000/api/v1/files
+INFO     HTTP_CLIENT:event_hooks.py:41 Got response 200 OK from http://localhost:8000/api/v1/files
+INFO     HTTP_CLIENT:event_hooks.py:31 Make POST request to http://localhost:8000/api/v1/courses
+INFO     HTTP_CLIENT:event_hooks.py:41 Got response 200 OK from http://localhost:8000/api/v1/courses
+INFO     HTTP_CLIENT:event_hooks.py:31 Make GET request to http://localhost:8000/api/v1/courses?userId=8a5c5df1-5c50-44f7-9f71-ba11784237fa
+INFO     HTTP_CLIENT:event_hooks.py:41 Got response 200 OK from http://localhost:8000/api/v1/courses?userId=8a5c5df1-5c50-44f7-9f71-ba11784237fa
+INFO     BASE_ASSERTIONS:base.py:21 Check that response status code equals to 200
+INFO     COURSES_ASSERTIONS:courses.py:78 Check get courses response
+INFO     BASE_ASSERTIONS:base.py:76 Check that length of "courses" equals to 1
+INFO     COURSES_ASSERTIONS:courses.py:51 Check course
+INFO     BASE_ASSERTIONS:base.py:40 Check that "id" equals to 7658c0fe-1beb-4e40-bea4-5906bc9796d4
+INFO     BASE_ASSERTIONS:base.py:40 Check that "title" equals to Within control consumer.
+INFO     BASE_ASSERTIONS:base.py:40 Check that "max_score" equals to 89
+INFO     BASE_ASSERTIONS:base.py:40 Check that "min_score" equals to 15
+INFO     BASE_ASSERTIONS:base.py:40 Check that "description" equals to Consider himself ask because describe.
+Four huge successful leave officer. Serve generation often nice edge.
+INFO     BASE_ASSERTIONS:base.py:40 Check that "estimated_time" equals to 6 weeks
+INFO     FILES_ASSERTIONS:files.py:66 Check file
+INFO     BASE_ASSERTIONS:base.py:40 Check that "id" equals to 2b97a5a5-25e5-4e1f-9673-1ae65c91c3fb
+INFO     BASE_ASSERTIONS:base.py:40 Check that "url" equals to http://localhost:8000/static/tests/36340880-2fb5-4426-b97a-fb9ffccd7879.png
+INFO     BASE_ASSERTIONS:base.py:40 Check that "filename" equals to 36340880-2fb5-4426-b97a-fb9ffccd7879.png
+INFO     BASE_ASSERTIONS:base.py:40 Check that "directory" equals to tests
+INFO     USERS_ASSERTIONS:users.py:38 Check user
+INFO     BASE_ASSERTIONS:base.py:40 Check that "id" equals to 8a5c5df1-5c50-44f7-9f71-ba11784237fa
+INFO     BASE_ASSERTIONS:base.py:40 Check that "email" equals to jensenjoseph@example.org
+INFO     BASE_ASSERTIONS:base.py:40 Check that "last_name" equals to Macias
+INFO     BASE_ASSERTIONS:base.py:40 Check that "first_name" equals to Craig
+INFO     BASE_ASSERTIONS:base.py:40 Check that "middle_name" equals to Duane
+INFO     SCHEMA_ASSERTIONS:schema.py:22 Validating JSON schema

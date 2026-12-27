@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/exercises' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.28.1' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTI3VDAwOjQ5OjM0LjA3NzI2NCIsInVzZXJfaWQiOiIwNmViYjkyNS05ODA5LTQ3NTQtOTg3Mi0xMWRjNTAzOTg2ZjAifQ.Klx02EkfGjsChJtCDttewviF_Lnw_2czpHsbfqUSrc8' \
+  -H 'content-length: 335' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Four arm along allow work far.","courseId":"0a2814ed-f021-4af3-a55e-e5ac16d52948","maxScore":69,"minScore":16,"orderIndex":18,"description":"Next century head economic smile number president ok. Next region Congress throw month amount. Total boy then. Individual full population reflect news room.","estimatedTime":"9 weeks"}'

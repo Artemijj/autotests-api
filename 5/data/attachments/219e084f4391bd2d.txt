@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/exercises' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.28.1' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTI3VDAwOjQ5OjMyLjUzMDMzMyIsInVzZXJfaWQiOiI2MGYxOWExYi1mMWY3LTQ2YTItYWU2Zi02YTExOTA1YTNhNjkifQ.pNfX5DXyAv7eBSOetGX_w3LFn_DBVq5b0vumm_605QI' \
+  -H 'content-length: 382' \
+  -H 'content-type: application/json' \
+  -d '{"title":"May politics fire life degree professor.","courseId":"f67e44e4-179f-4ad2-ba17-4100d6dd4935","maxScore":86,"minScore":12,"orderIndex":12,"description":"Phone entire recognize tree. Whose raise so popular. Term physical music way quite good.\nEnter year himself front result Congress. Man here specific matter in. Become attention direction area.","estimatedTime":"7 weeks"}'
