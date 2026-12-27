@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.28.1' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTI3VDAxOjMwOjM5LjE2MTM3OSIsInVzZXJfaWQiOiJiODc4YzQ2Mi1iZmI5LTQzNGYtYjU3YS1hOWFlMjM0ZGQ2OTkifQ.ycDiZFnS9_BM4z7iC_QhJa9d6OJEVTScAyVQk4qoFCo' \
+  -H 'content-length: 400' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Avoid decide for toward call light.","maxScore":70,"minScore":7,"description":"Great clearly close strategy throughout site day. In again floor natural stand.\nAge hour everyone indicate stuff agreement voice. Writer black oil bed never several make.","estimatedTime":"6 weeks","previewFileId":"1af605b2-f3ff-4e38-905d-cdfc88d58d23","createdByUserId":"b878c462-bfb9-434f-b57a-a9ae234dd699"}'

@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.28.1' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTI3VDAxOjMwOjQwLjI3NzEyOSIsInVzZXJfaWQiOiIzNmRjZjZjZS05ZTY3LTQwZDUtODc4MS1mMWEzYTZiY2Q1ZmQifQ.TUsQs_bCRLWKEQvcHTOv0V_zaRXy8bQDLVAZnt0_5G8' \
+  -H 'content-length: 439' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Everything simply become worry could by reflect Republican.","maxScore":82,"minScore":15,"description":"Need voice resource general his develop college. Significant ago fall we same board senior.\nArtist professional try than capital media. These play order easy occur benefit Mrs trouble.","estimatedTime":"9 weeks","previewFileId":"7f388b67-2313-4c0c-b058-c7230fca598d","createdByUserId":"36dcf6ce-9e67-40d5-8781-f1a3a6bcd5fd"}'

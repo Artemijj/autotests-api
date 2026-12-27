@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.28.1' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTI3VDAxOjMwOjM3Ljk5NTAyMiIsInVzZXJfaWQiOiI5NDBlYTAyOS1hYjU4LTRjNjUtYTE4My1mNzlkZTJmOTA0MjEifQ.vgWEhr-0h7YY063SDBpDbzlsLKJitWCBeqsbn6nFWlw' \
+  -H 'content-length: 383' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Matter cost attorney along hear always window.","maxScore":63,"minScore":16,"description":"Program become respond or position model stand. We whole land natural great former technology thus.\nGas picture manager from season consumer.","estimatedTime":"2 weeks","previewFileId":"dbb028ce-1b8f-44fb-ad35-60c0d845ae41","createdByUserId":"940ea029-ab58-4c65-a183-f79de2f90421"}'

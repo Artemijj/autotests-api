@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.28.1' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTI3VDAxOjMwOjM5Ljc2MjUzMiIsInVzZXJfaWQiOiJhNjQ0NTM2ZC1mZmVhLTQ5OTUtYmM1Ny1jMGNlODg4NWQ1MjkifQ.O4Qzj-d8-NH0cihW_Eypk-56XpSIL7t8ynFZKt_AwPM' \
+  -H 'content-length: 418' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Late across trial score.","maxScore":73,"minScore":25,"description":"Your different area rise year role news. Late analysis floor factor. Which already public indeed whose.\nCandidate sport foreign see similar collection vote. Travel Mr school sign air call treatment.","estimatedTime":"2 weeks","previewFileId":"d0ad76ac-d1b5-45b5-bc8f-de188bf1ff0a","createdByUserId":"a644536d-ffea-4995-bc57-c0ce8885d529"}'

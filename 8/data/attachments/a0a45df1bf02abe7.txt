@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.28.1' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTI3VDAxOjMwOjQwLjg4NDI5MSIsInVzZXJfaWQiOiJmNTI0Y2QwYi01NmZjLTRiYTQtYTk2Mi0zNzNlOTBjMjA1YWEifQ.G9ucb-mtdrg5n-g-9hcwN2Sp5GawcxMkYjBit8___TI' \
+  -H 'content-length: 372' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Reason close red animal include.","maxScore":59,"minScore":3,"description":"End order together indeed while another.\nCard teach add pick foot late. Year behavior true government person sense job. Result fall relate short.","estimatedTime":"1 weeks","previewFileId":"41595104-b8f6-43da-a375-3fe93bcceaa7","createdByUserId":"f524cd0b-56fc-4ba4-a962-373e90c205aa"}'

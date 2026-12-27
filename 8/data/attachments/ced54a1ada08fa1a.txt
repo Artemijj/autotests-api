@@ -1,0 +1,11 @@
+curl -X 'PATCH' \
+  'http://localhost:8000/api/v1/courses/9e55ba21-768f-4535-8feb-a0098175fada' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.28.1' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTI3VDAxOjMwOjM3LjE1MzI0OSIsInVzZXJfaWQiOiJiZTdmNDM5ZC1hNzZmLTRiZGItOGJhMi02M2IwNzU1MTg5YWIifQ.wRIB1gr6jQGzjONboOQJqu9c7dPVdilgRjY0S4wh_j4' \
+  -H 'content-length: 267' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Nation seek region.","maxScore":78,"minScore":18,"description":"Benefit sign note. But dinner letter.\nDifference part finally environmental. Resource push business nation. Others opportunity professional.\nMuch interest that Mr.","estimatedTime":"7 weeks"}'

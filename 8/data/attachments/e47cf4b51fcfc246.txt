@@ -1,0 +1,15 @@
+INFO     HTTP_CLIENT:event_hooks.py:31 Make POST request to http://localhost:8000/api/v1/users
+INFO     HTTP_CLIENT:event_hooks.py:41 Got response 200 OK from http://localhost:8000/api/v1/users
+INFO     HTTP_CLIENT:event_hooks.py:31 Make POST request to http://localhost:8000/api/v1/authentication/login
+INFO     HTTP_CLIENT:event_hooks.py:41 Got response 200 OK from http://localhost:8000/api/v1/authentication/login
+INFO     HTTP_CLIENT:event_hooks.py:31 Make GET request to http://localhost:8000/api/v1/users/me
+INFO     HTTP_CLIENT:event_hooks.py:41 Got response 200 OK from http://localhost:8000/api/v1/users/me
+INFO     BASE_ASSERTIONS:base.py:21 Check that response status code equals to 200
+INFO     USERS_ASSERTIONS:users.py:56 Check get user response
+INFO     USERS_ASSERTIONS:users.py:38 Check user
+INFO     BASE_ASSERTIONS:base.py:40 Check that "id" equals to 2bb218e9-3dea-4fa9-98f0-c087b5f4ba5c
+INFO     BASE_ASSERTIONS:base.py:40 Check that "email" equals to joshuaestes@example.com
+INFO     BASE_ASSERTIONS:base.py:40 Check that "last_name" equals to Rodriguez
+INFO     BASE_ASSERTIONS:base.py:40 Check that "first_name" equals to Crystal
+INFO     BASE_ASSERTIONS:base.py:40 Check that "middle_name" equals to Rhonda
+INFO     SCHEMA_ASSERTIONS:schema.py:22 Validating JSON schema

@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.28.1' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTI3VDAxOjMwOjM2LjEwODcwOCIsInVzZXJfaWQiOiIxMDc5ZTk4Yy1hOWZiLTQyM2UtYjQ5OS1mOTM4NWNjMDMxYjAifQ.Pt3id6yuB6qlCA4fVBwmAqUInNZLGt9UE3yeoe6UDeA' \
+  -H 'content-length: 325' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Away day onto share large past.","maxScore":90,"minScore":27,"description":"Let cover buy accept day wife. Attorney thousand foot hard black wall.\nNotice treat deal drug bed.","estimatedTime":"8 weeks","previewFileId":"a946115a-816e-48b3-aa49-dd43bd8c7c13","createdByUserId":"1079e98c-a9fb-423e-b499-f9385cc031b0"}'

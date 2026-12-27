@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.28.1' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTI3VDAxOjMwOjM3LjE1MzI0OSIsInVzZXJfaWQiOiJiZTdmNDM5ZC1hNzZmLTRiZGItOGJhMi02M2IwNzU1MTg5YWIifQ.wRIB1gr6jQGzjONboOQJqu9c7dPVdilgRjY0S4wh_j4' \
+  -H 'content-length: 372' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Fly guy deal to.","maxScore":95,"minScore":13,"description":"Represent treat culture owner way month few. Travel energy each no full.\nStudy either central every writer gun.\nNor modern cultural will reflect fish describe.","estimatedTime":"7 weeks","previewFileId":"c352db74-93f1-4567-9ce2-a455f9f30dbb","createdByUserId":"be7f439d-a76f-4bdb-8ba2-63b0755189ab"}'

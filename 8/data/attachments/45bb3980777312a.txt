@@ -1,0 +1,11 @@
+curl -X 'PATCH' \
+  'http://localhost:8000/api/v1/exercises/47f69ed2-f77d-4d4b-b533-b24b8b26db4d' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.28.1' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTI3VDAxOjMwOjM5LjE2MTM3OSIsInVzZXJfaWQiOiJiODc4YzQ2Mi1iZmI5LTQzNGYtYjU3YS1hOWFlMjM0ZGQ2OTkifQ.ycDiZFnS9_BM4z7iC_QhJa9d6OJEVTScAyVQk4qoFCo' \
+  -H 'content-length: 292' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Small industry world floor sport enjoy tend.","maxScore":50,"minScore":8,"orderIndex":46,"description":"Will herself impact soon from affect different. Occur dark American including lose performance couple. Describe try person alone appear early present.","estimatedTime":"6 weeks"}'
