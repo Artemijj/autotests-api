@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.28.1' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTI3VDIzOjMyOjEwLjY5MTU0OSIsInVzZXJfaWQiOiIwOWQ2M2U5ZS1kNTZlLTQ3ZGYtYjBlYy1mMWQ1MTQxMjQ2NjkifQ.cQOrseJRhHM0ZcMmJsudQ0VLt6AGk5doS3ZnDjlQeQM' \
+  -H 'content-length: 358' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Provide perhaps smile buy until hospital give.","maxScore":99,"minScore":25,"description":"Growth military picture behind. Brother talk according series sign. Answer quickly production foreign protect method.","estimatedTime":"1 weeks","previewFileId":"806fcc71-9820-4350-814f-031feca8d465","createdByUserId":"09d63e9e-d56e-47df-b0ec-f1d514124669"}'

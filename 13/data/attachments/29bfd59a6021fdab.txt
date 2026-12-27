@@ -1,0 +1,11 @@
+curl -X 'PATCH' \
+  'http://localhost:8000/api/v1/courses/241e0e8a-f41e-48d6-8235-bdc7d8c541ea' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.28.1' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTI3VDIzOjMyOjA4LjE4MDcwNSIsInVzZXJfaWQiOiI1NmZkMzlkOC0zNWQ5LTQ4NzktOTVmMC0zZTY5OGUxNjE3ZWIifQ.bsdaAnAyk3B8Q2gX09dkiekDyHRkaW6xyRSxB7CryGQ' \
+  -H 'content-length: 254' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Or like win change away type.","maxScore":55,"minScore":15,"description":"History best central once concern. About social experience similar maybe.\nRespond page somebody generation car. Her similar together quality.","estimatedTime":"5 weeks"}'

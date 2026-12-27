@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.28.1' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTI3VDIzOjMyOjEwLjkzMTA5MyIsInVzZXJfaWQiOiJkZDhmMDNhZi02ODRmLTQyODctYjYyYi05M2Q0N2EwM2MyNGQifQ.7zCJ9mBlsXm_spz--lCp1MlG-5fvaljq0vR66lnX5tk' \
+  -H 'content-length: 352' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Large throughout trouble support clearly.","maxScore":90,"minScore":2,"description":"Do newspaper risk begin. Protect agent condition. Glass couple this drive. Do land will choose quite doctor security.","estimatedTime":"3 weeks","previewFileId":"7968ea15-2e6a-4dbe-818a-723613f32bcb","createdByUserId":"dd8f03af-684f-4287-b62b-93d47a03c24d"}'

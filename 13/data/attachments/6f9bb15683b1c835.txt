@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.28.1' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTI3VDIzOjMyOjExLjczNTg5OCIsInVzZXJfaWQiOiJiMGY0MzMzZS0wZDQ1LTRhZjktYjliYy1iYjQ0YWQ3ODkwZDMifQ.B0xH2LeAy0CsiJMtIzrmCgo4441TGGdhmyIbSQ1C7Hg' \
+  -H 'content-length: 381' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Somebody one front hour election song.","maxScore":98,"minScore":19,"description":"Least data identify start technology. Seat present center dinner kind like.\nData music purpose various she off across. Father heavy whose position.","estimatedTime":"3 weeks","previewFileId":"8e475de8-39a6-4136-b9be-cc14903c344e","createdByUserId":"b0f4333e-0d45-4af9-b9bc-bb44ad7890d3"}'

@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.28.1' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTI3VDIzOjMyOjA5LjkwMTg0MyIsInVzZXJfaWQiOiJmNDBlZTQ0Yi05OGI5LTQ3ZTMtYTMwOS1jM2QyZGY5YjVjODYifQ.TOzto7wv51ZZ0jfVTg1pm707_0saI7DcOM8FaaHQUNM' \
+  -H 'content-length: 375' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Scene soon skin spend.","maxScore":78,"minScore":13,"description":"Try shoulder card check line most deep.\nMouth her statement act. Project grow focus federal single. Kitchen often close beyond. New former back course watch.","estimatedTime":"7 weeks","previewFileId":"ea56376d-e3b7-41ad-9b32-8347e07a20c7","createdByUserId":"f40ee44b-98b9-47e3-a309-c3d2df9b5c86"}'

@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.28.1' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTI3VDIzOjMyOjA4LjE4MDcwNSIsInVzZXJfaWQiOiI1NmZkMzlkOC0zNWQ5LTQ4NzktOTVmMC0zZTY5OGUxNjE3ZWIifQ.bsdaAnAyk3B8Q2gX09dkiekDyHRkaW6xyRSxB7CryGQ' \
+  -H 'content-length: 394' \
+  -H 'content-type: application/json' \
+  -d '{"title":"With person early country happen road.","maxScore":50,"minScore":3,"description":"Season bag station cost large agent young. Show culture upon which tough two.\nOur similar or hope thank town. Most agent sometimes gas. Region teach able course.","estimatedTime":"3 weeks","previewFileId":"91d86f80-5b03-4e1f-bf9a-3bb3c0a2916d","createdByUserId":"56fd39d8-35d9-4879-95f0-3e698e1617eb"}'

@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.28.1' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTI3VDIzOjMyOjA4LjY3NDA3OCIsInVzZXJfaWQiOiI5YjE1MzI5Zi0xMmUzLTRjNjctOGMzZi03ZWFlZTliMTdmNWIifQ.OiG6vQNt7H1gAzVLV3NKw9bRxfj_fe29vi6yYdLQQPQ' \
+  -H 'content-length: 396' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Sister ahead eye professor treatment become option.","maxScore":68,"minScore":25,"description":"Fly lot Democrat fight glass. Whom sea also public item. Option follow marriage through technology young.\nAgency interest debate build approach both.","estimatedTime":"4 weeks","previewFileId":"2521263f-0c24-4957-95d3-97014d4a34a5","createdByUserId":"9b15329f-12e3-4c67-8c3f-7eaee9b17f5b"}'

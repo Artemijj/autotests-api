@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/exercises' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.28.1' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTI3VDIzOjMyOjEwLjY5MTU0OSIsInVzZXJfaWQiOiIwOWQ2M2U5ZS1kNTZlLTQ3ZGYtYjBlYy1mMWQ1MTQxMjQ2NjkifQ.cQOrseJRhHM0ZcMmJsudQ0VLt6AGk5doS3ZnDjlQeQM' \
+  -H 'content-length: 312' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Front them which training candidate watch total.","courseId":"26252fa6-6123-4ca6-87e6-e5ead73bcc4f","maxScore":88,"minScore":23,"orderIndex":33,"description":"Camera current industry same.\nCreate network study situation peace dream smile. Receive less machine attack court.","estimatedTime":"7 weeks"}'

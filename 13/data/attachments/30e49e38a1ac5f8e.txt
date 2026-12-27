@@ -1,0 +1,19 @@
+INFO     HTTP_CLIENT:event_hooks.py:31 Make POST request to http://localhost:8000/api/v1/users
+INFO     HTTP_CLIENT:event_hooks.py:41 Got response 200 OK from http://localhost:8000/api/v1/users
+INFO     HTTP_CLIENT:event_hooks.py:31 Make POST request to http://localhost:8000/api/v1/authentication/login
+INFO     HTTP_CLIENT:event_hooks.py:41 Got response 200 OK from http://localhost:8000/api/v1/authentication/login
+INFO     HTTP_CLIENT:event_hooks.py:31 Make POST request to http://localhost:8000/api/v1/files
+INFO     HTTP_CLIENT:event_hooks.py:41 Got response 200 OK from http://localhost:8000/api/v1/files
+INFO     HTTP_CLIENT:event_hooks.py:31 Make POST request to http://localhost:8000/api/v1/courses
+INFO     HTTP_CLIENT:event_hooks.py:41 Got response 200 OK from http://localhost:8000/api/v1/courses
+INFO     BASE_ASSERTIONS:base.py:21 Check that response status code equals to 200
+INFO     COURSES_ASSERTIONS:courses.py:96 Check create course response
+INFO     BASE_ASSERTIONS:base.py:40 Check that "title" equals to Sister ahead eye professor treatment become option.
+INFO     BASE_ASSERTIONS:base.py:40 Check that "max_score" equals to 68
+INFO     BASE_ASSERTIONS:base.py:40 Check that "min_score" equals to 25
+INFO     BASE_ASSERTIONS:base.py:40 Check that "description" equals to Fly lot Democrat fight glass. Whom sea also public item. Option follow marriage through technology young.
+Agency interest debate build approach both.
+INFO     BASE_ASSERTIONS:base.py:40 Check that "estimated_time" equals to 4 weeks
+INFO     BASE_ASSERTIONS:base.py:40 Check that "preview_file_id" equals to 2521263f-0c24-4957-95d3-97014d4a34a5
+INFO     BASE_ASSERTIONS:base.py:40 Check that "created_by_user_id" equals to 9b15329f-12e3-4c67-8c3f-7eaee9b17f5b
+INFO     SCHEMA_ASSERTIONS:schema.py:22 Validating JSON schema
