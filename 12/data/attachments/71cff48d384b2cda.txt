@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.28.1' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTI3VDAzOjAzOjI0LjYxOTQzMCIsInVzZXJfaWQiOiJhYzg0ZDYxMC01NWQyLTQyNWEtOTIyYi0wZWI2ZTMwODcwNDYifQ.g2PAzJZMx0aEKQ77xHXtq9dpsYbVnBkXgTeOXjvLtQo' \
+  -H 'content-length: 414' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Soldier agreement reason own large own class.","maxScore":62,"minScore":6,"description":"These treat time allow while style over. And agreement big arrive case cause age.\nCut similar difficult always live any indeed. Agency suffer director fear young source open.","estimatedTime":"4 weeks","previewFileId":"6126298d-267b-425e-97f7-9d8f1a240c10","createdByUserId":"ac84d610-55d2-425a-922b-0eb6e3087046"}'

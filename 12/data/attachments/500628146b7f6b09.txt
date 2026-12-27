@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.28.1' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTI3VDAzOjAzOjI1LjIwMjkxMCIsInVzZXJfaWQiOiI3NjJiM2E4ZC04NDNmLTQ4MjQtOTdiNy04Y2NjYzAzOTVkYmEifQ.JEFHQBZdLgN6-j16Y5I8VVXP-QuP5hII1sviRDsIIQ8' \
+  -H 'content-length: 363' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Decision every perhaps cover teach music.","maxScore":72,"minScore":23,"description":"You must research shake article growth at. Picture improve cut campaign above.\nRule appear child majority bring discuss piece.","estimatedTime":"2 weeks","previewFileId":"51f18550-6892-4185-b12e-4e02c10756d8","createdByUserId":"762b3a8d-843f-4824-97b7-8cccc0395dba"}'

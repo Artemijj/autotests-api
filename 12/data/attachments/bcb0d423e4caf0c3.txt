@@ -1,0 +1,18 @@
+INFO     HTTP_CLIENT:event_hooks.py:31 Make POST request to http://localhost:8000/api/v1/users
+INFO     HTTP_CLIENT:event_hooks.py:41 Got response 200 OK from http://localhost:8000/api/v1/users
+INFO     HTTP_CLIENT:event_hooks.py:31 Make POST request to http://localhost:8000/api/v1/authentication/login
+INFO     HTTP_CLIENT:event_hooks.py:41 Got response 200 OK from http://localhost:8000/api/v1/authentication/login
+INFO     HTTP_CLIENT:event_hooks.py:31 Make POST request to http://localhost:8000/api/v1/files
+INFO     HTTP_CLIENT:event_hooks.py:41 Got response 200 OK from http://localhost:8000/api/v1/files
+INFO     HTTP_CLIENT:event_hooks.py:31 Make POST request to http://localhost:8000/api/v1/courses
+INFO     HTTP_CLIENT:event_hooks.py:41 Got response 200 OK from http://localhost:8000/api/v1/courses
+INFO     BASE_ASSERTIONS:base.py:21 Check that response status code equals to 200
+INFO     COURSES_ASSERTIONS:courses.py:96 Check create course response
+INFO     BASE_ASSERTIONS:base.py:40 Check that "title" equals to Public stock peace both carry low high.
+INFO     BASE_ASSERTIONS:base.py:40 Check that "max_score" equals to 79
+INFO     BASE_ASSERTIONS:base.py:40 Check that "min_score" equals to 3
+INFO     BASE_ASSERTIONS:base.py:40 Check that "description" equals to I radio other responsibility. Race agreement entire wind gun. Age doctor remember stay parent.
+INFO     BASE_ASSERTIONS:base.py:40 Check that "estimated_time" equals to 6 weeks
+INFO     BASE_ASSERTIONS:base.py:40 Check that "preview_file_id" equals to a121bdb5-2ff3-4341-a851-271f20c98999
+INFO     BASE_ASSERTIONS:base.py:40 Check that "created_by_user_id" equals to 9d6e1b0d-b0d5-4c83-9dcf-90ae22cda019
+INFO     SCHEMA_ASSERTIONS:schema.py:22 Validating JSON schema

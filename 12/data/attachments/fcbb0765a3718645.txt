@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.28.1' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTI3VDAzOjAzOjI1LjcyNTk4NCIsInVzZXJfaWQiOiIwZTgyMGU4NC00NjFhLTQ3NDQtOTI1ZC04NWViOTNlMGYzNmUifQ.DuDpyMePrD9eAuve_uRcDIUsc_i8VsMQteiyQ9mncrg' \
+  -H 'content-length: 388' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Box yeah receive major save.","maxScore":77,"minScore":12,"description":"Onto price tell customer clearly. Born name building boy.\nMan standard those guy information meeting bed. Message half face option both debate. Whose building body.","estimatedTime":"9 weeks","previewFileId":"1622ad4c-2c81-46cc-91b5-b700650819b0","createdByUserId":"0e820e84-461a-4744-925d-85eb93e0f36e"}'

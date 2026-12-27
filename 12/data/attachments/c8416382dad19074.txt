@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.28.1' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTI3VDAzOjAzOjIxLjkxNjA1NiIsInVzZXJfaWQiOiJmZjRiNmY1Zi1hNDRjLTRmMDktYTdmNi02MjRkMDdmNWRkYjkifQ.yyEGNViehL4p8kQBN5qRG6Sv77I01gVJr2Z_soJ_M7E' \
+  -H 'content-length: 337' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Early pick head win building seven.","maxScore":85,"minScore":28,"description":"Account protect instead kind. So economy address hit. Mind difference color its again day street activity.","estimatedTime":"10 weeks","previewFileId":"eb080dbb-7428-4d97-bfdf-af27f4c1ab59","createdByUserId":"ff4b6f5f-a44c-4f09-a7f6-624d07f5ddb9"}'

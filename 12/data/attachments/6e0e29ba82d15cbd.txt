@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/exercises' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.28.1' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTI3VDAzOjAzOjI0LjA5NjE3OCIsInVzZXJfaWQiOiI5YzU5MDJkZC1iZjUwLTQxYmItODQ2NC0wNjljMGZlOWI1NDIifQ.Ga4p34EVkJ6Pl5x0wp3k9A8Orzw2w-4IK37V6lu_oW8' \
+  -H 'content-length: 380' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Amount unit represent clearly reach.","courseId":"393ddf29-bdbf-4dfe-86f4-a180638f8544","maxScore":52,"minScore":26,"orderIndex":75,"description":"Him somebody writer north. Evidence professional my girl better professional fire product. Position firm concern possible social eye.\nActivity type prevent past like by book. Kind pattern third.","estimatedTime":"6 weeks"}'
