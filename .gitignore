@@ -33,6 +33,12 @@ reports/
 *.key
 secrets.json
 
+# coverage
+coverage.html
+coverage-results
+coverage-report.json
+coverage-history.json
+
 # Системные файлы ОС
 .DS_Store
 Thumbs.db
