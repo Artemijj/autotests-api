@@ -67,6 +67,7 @@ jobs:
 
       # Генерируем HTML-отчет и обновляем историю
       - name: Generate Coverage report
+        if: always()
         run: |
           swagger-coverage-tool save-report
 
