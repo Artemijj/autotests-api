@@ -1,0 +1,11 @@
+curl -X 'PATCH' \
+  'http://localhost:8000/api/v1/courses/b09648d9-e503-4853-a953-cb6f0feceb36' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.28.1' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTI3VDAxOjEyOjM2Ljc1OTIxMyIsInVzZXJfaWQiOiJiOTg2ZjRhNS1mOWFkLTQ1ZjEtYTI5Ni01MWVjMzJjYWQyNWMifQ.KhcX06m7WxoqAbEwzOIu6v9USFiVucMVteCf80tLYTQ' \
+  -H 'content-length: 327' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Reflect discuss hair guess group like everybody.","maxScore":67,"minScore":20,"description":"Young month occur approach company. Majority side no door water focus. Use adult two glass.\nVisit woman use test interview campaign teacher event. Ago power finish court able. Own response stuff.","estimatedTime":"6 weeks"}'

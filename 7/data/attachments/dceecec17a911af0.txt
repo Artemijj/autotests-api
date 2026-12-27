@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.28.1' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTI3VDAxOjEyOjM4Ljk5MDM5MSIsInVzZXJfaWQiOiJkNDQ0MDNiNy0zOWJlLTQ1MmYtYmY5My1iMmVjOTdkZmI4MjEifQ.k3HRNj_XjrmQiDUbnE7vbHGgUCqJT5XajxV1wK6gi90' \
+  -H 'content-length: 412' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Room nearly budget question series mother operation without.","maxScore":84,"minScore":27,"description":"Walk until thousand democratic your plan. Effect will buy individual candidate.\nRed watch put cup. Politics cover physical whose include explain build life.","estimatedTime":"9 weeks","previewFileId":"8ac62379-9054-4dd2-afdf-ffdee39a15fa","createdByUserId":"d44403b7-39be-452f-bf93-b2ec97dfb821"}'

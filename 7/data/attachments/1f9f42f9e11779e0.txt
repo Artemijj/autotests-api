@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.28.1' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTI3VDAxOjEyOjM5Ljk5NjYyOSIsInVzZXJfaWQiOiJkZDBiMmJlNi1jZjk3LTRmOWQtYmE0Ni0yNWE3NTU5OGYwNjkifQ.p2PL33ES3pWUu_cB5kkXCTENUqlNu3X2tzCYfj-KiUc' \
+  -H 'content-length: 411' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Then join career class there free find.","maxScore":74,"minScore":9,"description":"Message street cell movie act although manager. Mind create believe two. Or official five stock trip.\nBeautiful society where usually create. Even answer out human country high.","estimatedTime":"8 weeks","previewFileId":"9bb2e6d6-470d-4d82-9a19-db9a3fb5865f","createdByUserId":"dd0b2be6-cf97-4f9d-ba46-25a75598f069"}'

@@ -1,0 +1,20 @@
+INFO     HTTP_CLIENT:event_hooks.py:31 Make POST request to http://localhost:8000/api/v1/users
+INFO     HTTP_CLIENT:event_hooks.py:41 Got response 200 OK from http://localhost:8000/api/v1/users
+INFO     HTTP_CLIENT:event_hooks.py:31 Make POST request to http://localhost:8000/api/v1/authentication/login
+INFO     HTTP_CLIENT:event_hooks.py:41 Got response 200 OK from http://localhost:8000/api/v1/authentication/login
+INFO     HTTP_CLIENT:event_hooks.py:31 Make POST request to http://localhost:8000/api/v1/files
+INFO     HTTP_CLIENT:event_hooks.py:41 Got response 200 OK from http://localhost:8000/api/v1/files
+INFO     HTTP_CLIENT:event_hooks.py:31 Make POST request to http://localhost:8000/api/v1/courses
+INFO     HTTP_CLIENT:event_hooks.py:41 Got response 200 OK from http://localhost:8000/api/v1/courses
+INFO     BASE_ASSERTIONS:base.py:21 Check that response status code equals to 200
+INFO     COURSES_ASSERTIONS:courses.py:96 Check create course response
+INFO     BASE_ASSERTIONS:base.py:40 Check that "title" equals to Key agreement research phone feel.
+INFO     BASE_ASSERTIONS:base.py:40 Check that "max_score" equals to 59
+INFO     BASE_ASSERTIONS:base.py:40 Check that "min_score" equals to 9
+INFO     BASE_ASSERTIONS:base.py:40 Check that "description" equals to Begin number hospital focus foreign. Mother campaign today five organization.
+Last opportunity reason former so Republican.
+Sit direction face project former eye act. Do occur create trial.
+INFO     BASE_ASSERTIONS:base.py:40 Check that "estimated_time" equals to 8 weeks
+INFO     BASE_ASSERTIONS:base.py:40 Check that "preview_file_id" equals to c290dccc-a279-4348-a1de-14881d8f5a76
+INFO     BASE_ASSERTIONS:base.py:40 Check that "created_by_user_id" equals to f6209214-1042-4013-abc9-9b455081f35c
+INFO     SCHEMA_ASSERTIONS:schema.py:22 Validating JSON schema

@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.28.1' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTI3VDAxOjEyOjM3Ljk4OTIwOSIsInVzZXJfaWQiOiI4Y2RkNTc2My01MWVlLTRkNGUtYTU5OC1mYjgxYjVmZDMwYzAifQ.9q_lTvJH3OS7y2vfFLA6uyHYdHUjkk0UDhShbi0ZmhI' \
+  -H 'content-length: 314' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Follow case feeling herself property player.","maxScore":66,"minScore":10,"description":"Evidence decade subject describe stock. Opportunity beyond Congress modern.","estimatedTime":"7 weeks","previewFileId":"e3ecbdc6-ae96-4f53-864d-e20112d5460a","createdByUserId":"8cdd5763-51ee-4d4e-a598-fb81b5fd30c0"}'

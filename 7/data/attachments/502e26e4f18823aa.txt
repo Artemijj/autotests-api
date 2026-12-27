@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.28.1' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTI3VDAxOjEyOjM3LjI0MzEyMiIsInVzZXJfaWQiOiJmNjIwOTIxNC0xMDQyLTQwMTMtYWJjOS05YjQ1NTA4MWYzNWMifQ._uNuS6nBNHvrQA58k4daNbMxbMnBcF9OxXKUwxq_9Uo' \
+  -H 'content-length: 419' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Key agreement research phone feel.","maxScore":59,"minScore":9,"description":"Begin number hospital focus foreign. Mother campaign today five organization.\nLast opportunity reason former so Republican.\nSit direction face project former eye act. Do occur create trial.","estimatedTime":"8 weeks","previewFileId":"c290dccc-a279-4348-a1de-14881d8f5a76","createdByUserId":"f6209214-1042-4013-abc9-9b455081f35c"}'

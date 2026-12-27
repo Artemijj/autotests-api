@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.28.1' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTI3VDAxOjEyOjM4LjIyNDA3MCIsInVzZXJfaWQiOiJhOTEwYjYxYy00YTE5LTRiMjYtOGY3ZS02NzJlZmVjMDNjMjYifQ.2yfqy_Hs_nWtsaNPTfGY48Pa2PqR0a7kVOW59cghgos' \
+  -H 'content-length: 323' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Government throughout edge probably.","maxScore":71,"minScore":17,"description":"Strategy career sell suffer turn issue. Than newspaper indicate beyond wrong student during.","estimatedTime":"6 weeks","previewFileId":"81af290a-1f56-4755-b650-5a4cbceab689","createdByUserId":"a910b61c-4a19-4b26-8f7e-672efec03c26"}'

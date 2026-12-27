@@ -1,0 +1,26 @@
+INFO     HTTP_CLIENT:event_hooks.py:31 Make POST request to http://localhost:8000/api/v1/users
+INFO     HTTP_CLIENT:event_hooks.py:41 Got response 200 OK from http://localhost:8000/api/v1/users
+INFO     HTTP_CLIENT:event_hooks.py:31 Make POST request to http://localhost:8000/api/v1/authentication/login
+INFO     HTTP_CLIENT:event_hooks.py:41 Got response 200 OK from http://localhost:8000/api/v1/authentication/login
+INFO     HTTP_CLIENT:event_hooks.py:31 Make POST request to http://localhost:8000/api/v1/files
+INFO     HTTP_CLIENT:event_hooks.py:41 Got response 200 OK from http://localhost:8000/api/v1/files
+INFO     HTTP_CLIENT:event_hooks.py:31 Make POST request to http://localhost:8000/api/v1/courses
+INFO     HTTP_CLIENT:event_hooks.py:41 Got response 200 OK from http://localhost:8000/api/v1/courses
+INFO     HTTP_CLIENT:event_hooks.py:31 Make POST request to http://localhost:8000/api/v1/exercises
+INFO     HTTP_CLIENT:event_hooks.py:41 Got response 200 OK from http://localhost:8000/api/v1/exercises
+INFO     HTTP_CLIENT:event_hooks.py:31 Make GET request to http://localhost:8000/api/v1/exercises?courseId=30e2f875-3fea-4c6b-a0c9-8ec606de978b
+INFO     HTTP_CLIENT:event_hooks.py:41 Got response 200 OK from http://localhost:8000/api/v1/exercises?courseId=30e2f875-3fea-4c6b-a0c9-8ec606de978b
+INFO     BASE_ASSERTIONS:base.py:21 Check that response status code equals to 200
+INFO     EXERCISES_ASSERTIONS:exercises.py:122 Check get exercises response
+INFO     BASE_ASSERTIONS:base.py:76 Check that length of "exercises" equals to 1
+INFO     EXERCISES_ASSERTIONS:exercises.py:51 Check exercise
+INFO     BASE_ASSERTIONS:base.py:40 Check that "id" equals to fc16355e-267a-41bd-834c-a6776a210352
+INFO     BASE_ASSERTIONS:base.py:40 Check that "title" equals to Realize rich loss voice.
+INFO     BASE_ASSERTIONS:base.py:40 Check that "course_id" equals to 30e2f875-3fea-4c6b-a0c9-8ec606de978b
+INFO     BASE_ASSERTIONS:base.py:40 Check that "max_score" equals to 81
+INFO     BASE_ASSERTIONS:base.py:40 Check that "min_score" equals to 27
+INFO     BASE_ASSERTIONS:base.py:40 Check that "order_index" equals to 24
+INFO     BASE_ASSERTIONS:base.py:40 Check that "description" equals to With middle writer they thought south. Enough indicate individual adult term same likely.
+Beat store must clear. Close head same thought. Spring far light wind increase one.
+INFO     BASE_ASSERTIONS:base.py:40 Check that "estimated_time" equals to 2 weeks
+INFO     SCHEMA_ASSERTIONS:schema.py:22 Validating JSON schema
