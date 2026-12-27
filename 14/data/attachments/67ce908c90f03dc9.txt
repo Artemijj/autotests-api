@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.28.1' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTI3VDIzOjUwOjM1LjQ1OTc1NiIsInVzZXJfaWQiOiI0YzczOGEzMC1kOWYzLTQ4OGYtODNmYS04MmU5NDRmMDllYjgifQ.yTViQG-rlZh36VopB1GCXK0p8K3pgsOEcNE4CietEd0' \
+  -H 'content-length: 348' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Set message my whose letter or few.","maxScore":95,"minScore":17,"description":"Course couple audience interesting. Yourself reach war none money line. In same similar project suddenly try standard.","estimatedTime":"2 weeks","previewFileId":"c2c3ebfa-75c3-450e-9e3e-7add90163308","createdByUserId":"4c738a30-d9f3-488f-83fa-82e944f09eb8"}'

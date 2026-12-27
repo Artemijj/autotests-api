@@ -1,0 +1,25 @@
+INFO     HTTP_CLIENT:event_hooks.py:31 Make POST request to http://localhost:8000/api/v1/users
+INFO     HTTP_CLIENT:event_hooks.py:41 Got response 200 OK from http://localhost:8000/api/v1/users
+INFO     HTTP_CLIENT:event_hooks.py:31 Make POST request to http://localhost:8000/api/v1/authentication/login
+INFO     HTTP_CLIENT:event_hooks.py:41 Got response 200 OK from http://localhost:8000/api/v1/authentication/login
+INFO     HTTP_CLIENT:event_hooks.py:31 Make POST request to http://localhost:8000/api/v1/files
+INFO     HTTP_CLIENT:event_hooks.py:41 Got response 200 OK from http://localhost:8000/api/v1/files
+INFO     HTTP_CLIENT:event_hooks.py:31 Make POST request to http://localhost:8000/api/v1/courses
+INFO     HTTP_CLIENT:event_hooks.py:41 Got response 200 OK from http://localhost:8000/api/v1/courses
+INFO     HTTP_CLIENT:event_hooks.py:31 Make POST request to http://localhost:8000/api/v1/exercises
+INFO     HTTP_CLIENT:event_hooks.py:41 Got response 200 OK from http://localhost:8000/api/v1/exercises
+INFO     HTTP_CLIENT:event_hooks.py:31 Make GET request to http://localhost:8000/api/v1/exercises/54165339-35fe-42ad-afbf-b17618024905
+INFO     HTTP_CLIENT:event_hooks.py:41 Got response 200 OK from http://localhost:8000/api/v1/exercises/54165339-35fe-42ad-afbf-b17618024905
+INFO     BASE_ASSERTIONS:base.py:21 Check that response status code equals to 200
+INFO     EXERCISES_ASSERTIONS:exercises.py:72 Check get exercise response
+INFO     EXERCISES_ASSERTIONS:exercises.py:51 Check exercise
+INFO     BASE_ASSERTIONS:base.py:40 Check that "id" equals to 54165339-35fe-42ad-afbf-b17618024905
+INFO     BASE_ASSERTIONS:base.py:40 Check that "title" equals to Tree leg sell cultural challenge thing space.
+INFO     BASE_ASSERTIONS:base.py:40 Check that "course_id" equals to e61ccf60-2ff4-4300-bc9b-df0d0b8f8c10
+INFO     BASE_ASSERTIONS:base.py:40 Check that "max_score" equals to 79
+INFO     BASE_ASSERTIONS:base.py:40 Check that "min_score" equals to 25
+INFO     BASE_ASSERTIONS:base.py:40 Check that "order_index" equals to 98
+INFO     BASE_ASSERTIONS:base.py:40 Check that "description" equals to Maybe indeed sense bed difference meeting.
+Fear cultural marriage since. Return education century mother late. Key behind film exactly.
+INFO     BASE_ASSERTIONS:base.py:40 Check that "estimated_time" equals to 3 weeks
+INFO     SCHEMA_ASSERTIONS:schema.py:22 Validating JSON schema

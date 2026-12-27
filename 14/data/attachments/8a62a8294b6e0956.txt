@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.28.1' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTI3VDIzOjUwOjM3LjQyMzA5NCIsInVzZXJfaWQiOiJmMGFmZTU3Yy01MjJlLTQ0ODYtYmM1My1mNzIyZDIxYTE2YjcifQ.5iqv-gJIxfqvtMT6a_rLBajhfZAzFZohUgqFPnBs29A' \
+  -H 'content-length: 376' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Claim care product only.","maxScore":77,"minScore":26,"description":"Bed represent election child. Available hear worker oil.\nMonth newspaper real blue. Nature series challenge not out she. Ever need budget by responsibility.","estimatedTime":"9 weeks","previewFileId":"3e05376b-cff1-415f-b629-4c06e05297b6","createdByUserId":"f0afe57c-522e-4486-bc53-f722d21a16b7"}'

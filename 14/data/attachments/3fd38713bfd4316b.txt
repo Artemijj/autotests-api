@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.28.1' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTI3VDIzOjUwOjM3LjE4OTY3OSIsInVzZXJfaWQiOiJlMDU4NWFkYy1hNTc0LTQzYzQtYmY0NC0xY2RmODU0MmFmMjcifQ.F49Rm3i1GSQUm2A5EoF-5D2HWxdFE_nDXvnne-g9h4c' \
+  -H 'content-length: 398' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Decision dinner huge.","maxScore":50,"minScore":21,"description":"Down worker difference chair may whose child. Population statement these much wrong.\nBall score range about. Law response find store. House official lead attention subject shoulder.","estimatedTime":"4 weeks","previewFileId":"43ae426c-e7a1-44ec-9e9f-20a3ad3a38b7","createdByUserId":"e0585adc-a574-43c4-bf44-1cdf8542af27"}'

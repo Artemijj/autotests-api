@@ -1,0 +1,11 @@
+curl -X 'PATCH' \
+  'http://localhost:8000/api/v1/courses/a6f6ce26-ba92-41e8-ad84-71566d4208c1' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.28.1' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTI3VDIzOjUwOjM0LjQ1NzUxNSIsInVzZXJfaWQiOiI1NzkzODQ4OS0yNjg0LTQ4NmYtOTk3Yy00NjJkNzJiMGNlODMifQ.MDMlOvWT6VnkhjsAsNYsz_bNqugmrWy_zdA_v9Kavcc' \
+  -H 'content-length: 229' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Mind seem hard tend thousand side money.","maxScore":76,"minScore":19,"description":"Truth example which story source suddenly owner oil. Into question onto. Teacher operation activity money.","estimatedTime":"1 weeks"}'

@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.28.1' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTI3VDIzOjUwOjM2LjQzNjI1NiIsInVzZXJfaWQiOiIyZGJiZjlmMi02N2Y0LTQyMDQtOWFmNi1iYjZiYzM3YzAyNDcifQ.LFSFqHVa5Tbep841yVaqUQB3bgkELn5hIH2z1C-sqSk' \
+  -H 'content-length: 371' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Huge forget first same leave.","maxScore":75,"minScore":8,"description":"Call protect free change television late only dinner. And measure oil some recognize dream.\nCup beyond add level within. Often across cost popular.","estimatedTime":"7 weeks","previewFileId":"0239ca7d-7c1f-44e6-b7f8-9f2ff0af9019","createdByUserId":"2dbbf9f2-67f4-4204-9af6-bb6bc37c0247"}'

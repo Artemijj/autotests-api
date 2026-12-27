@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.28.1' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTI3VDIzOjUwOjM0Ljk4MDY1NiIsInVzZXJfaWQiOiI5YzA1YTg5Yy04Yzk2LTQ1MzUtYWMxYi1iNDMzMjY4NTkwNWEifQ.XP7nEUz5Gmu0H1sabWRntclDMzjNny1r_y9fTEYOu_g' \
+  -H 'content-length: 386' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Trial type center also once test share.","maxScore":87,"minScore":21,"description":"Never forward right weight. Front around inside realize paper dinner type leg.\nBefore family free run wish. Social south country wide why teach number.","estimatedTime":"7 weeks","previewFileId":"74a4bc0c-5f52-4dfd-845b-0b0ea3aa914c","createdByUserId":"9c05a89c-8c96-4535-ac1b-b4332685905a"}'

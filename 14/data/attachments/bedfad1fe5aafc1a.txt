@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/exercises' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.28.1' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTI3VDIzOjUwOjM3LjQyMzA5NCIsInVzZXJfaWQiOiJmMGFmZTU3Yy01MjJlLTQ0ODYtYmM1My1mNzIyZDIxYTE2YjcifQ.5iqv-gJIxfqvtMT6a_rLBajhfZAzFZohUgqFPnBs29A' \
+  -H 'content-length: 360' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Term build technology success.","courseId":"9eb1d53f-b491-4718-9d78-ddcf73aa2b5a","maxScore":96,"minScore":25,"orderIndex":62,"description":"Kind find race institution always when. Unit street it north financial shake. Large forget face and phone.\nPurpose realize drive how include employee debate. For many why fund his.","estimatedTime":"9 weeks"}'

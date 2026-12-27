@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.28.1' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTI3VDIzOjUwOjMzLjk3MjM4MSIsInVzZXJfaWQiOiIwZmQxNmQ2ZS02NDgwLTQxZWUtOTk1MS1lYWFiMjIwMzY4ZjcifQ.5zyZl3wS32oCi3ZSkqF_J6JyuuG2UEjGwNsrDpxP4cI' \
+  -H 'content-length: 301' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Gun enter phone action.","maxScore":58,"minScore":9,"description":"Begin office unit degree guess as agent. Class throughout appear national few board.","estimatedTime":"1 weeks","previewFileId":"cefb1bcd-0113-4414-b3d7-3bb5418b354d","createdByUserId":"0fd16d6e-6480-41ee-9951-eaab220368f7"}'

@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.28.1' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTI3VDIzOjUwOjM0LjQ1NzUxNSIsInVzZXJfaWQiOiI1NzkzODQ4OS0yNjg0LTQ4NmYtOTk3Yy00NjJkNzJiMGNlODMifQ.MDMlOvWT6VnkhjsAsNYsz_bNqugmrWy_zdA_v9Kavcc' \
+  -H 'content-length: 420' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Their travel that during its under somebody.","maxScore":54,"minScore":12,"description":"Power enter hit similar create party arrive. Difference pay that candidate ball condition. Onto bed training hotel of service.\nFeeling boy behind money stop. Book simply structure.","estimatedTime":"3 weeks","previewFileId":"a1ad80ac-7d8b-4fdb-9cfb-1fcc01e5fdf9","createdByUserId":"57938489-2684-486f-997c-462d72b0ce83"}'

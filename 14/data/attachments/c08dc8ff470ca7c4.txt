@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.28.1' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTI3VDIzOjUwOjM1Ljk1NjcwNCIsInVzZXJfaWQiOiIwYTYxOWNiOC0yMGFhLTQ0NjUtODViNC1mOGM0MTNkNTc4NzgifQ.TiVgSoGuKC3FF5xASEaL39IXTTteE66QKuUMYYxAC34' \
+  -H 'content-length: 326' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Tv heart ball safe eat size play.","maxScore":55,"minScore":30,"description":"Particular home front that particular first operation. Wonder nation sound again to different leg.","estimatedTime":"1 weeks","previewFileId":"c5f1cc98-98e0-4287-add2-92a5d46b4328","createdByUserId":"0a619cb8-20aa-4465-85b4-f8c413d57878"}'
